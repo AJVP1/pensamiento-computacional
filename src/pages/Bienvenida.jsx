@@ -12,37 +12,17 @@ const Bienvenida = () => {
       </h1>
 
       <p className="mx-auto text-lg mt-10 text-justify">
-        El pensamiento computacional es una disciplina que ha sido definida como
-        “el conjunto de procesos de pensamiento implicados en la formulación de
-        problemas y sus soluciones, de manera que dichas soluciones sean
-        representadas de una forma que puedan ser efectivamente ejecutadas por
-        un agente de procesamiento de información”, entendiendo por esto último
-        a un humano, una máquina o una combinación de ambos.
-      </p>
-      <p className="mx-auto text-lg mt-6 text-justify">
-        Las herramientas básicas en las que se funda el pensamiento
-        computacional son la descomposición, la abstracción, el reconocimiento
-        de patrones y la algoritmia. Está ampliamente aceptado que estas
-        herramientas no sirven solamente a los profesionales de Ciencias de la
-        Computación y de Informática, sino a cualquier persona que deba resolver
-        problemas, con lo cual el pensamiento computacional deviene en una
-        técnica de resolución de problemas. Actualmente, los y las profesionales
-        de la Ingeniería requieren de una capacidad analítica que les permita
-        resolver problemas, y en ese sentido el pensamiento computacional se
-        convierte en un soporte invaluable de esa competencia (cada vez más las
-        ciencias de la computación y la informática constituyen una ciencia
-        básica para todas las ingenierías).
-      </p>
-      <p className="mx-auto text-lg mt-6 text-justify">
-        Si bien el pensamiento computacional no necesariamente requiere del uso
-        de computadoras, la programación de computadoras se convierte en su
-        complemento ideal. En primer lugar, porque permite comprobar, mediante
-        la codificación de un algoritmo en un programa, la validez de la
-        solución encontrada al problema, de manera sencilla y prácticamente
-        inmediata. En segundo lugar, porque la programación incentiva la
-        creatividad, la capacidad para la autoorganización y el trabajo en
-        equipo. En tercer lugar, porque la programación constituye un recurso
-        habitual del trabajo en el campo profesional de la ingeniería.
+        El pensamiento computacional es una disciplina orientada a formular
+        problemas y diseñar soluciones que puedan ser ejecutadas por humanos,
+        máquinas o ambos. Se basa en herramientas como la descomposición, la
+        abstracción, el reconocimiento de patrones y la algoritmia, y se aplica
+        como una técnica general de resolución de problemas, no solo en
+        informática. En el ámbito de la ingeniería, resulta fundamental para
+        desarrollar la capacidad analítica. Aunque no requiere necesariamente
+        computadoras, la programación es su complemento ideal, ya que permite
+        validar soluciones, fomenta la creatividad, la autoorganización y el
+        trabajo en equipo, y es una práctica habitual en el ejercicio
+        profesional de la ingeniería.
       </p>
 
       <h2 className="mt-6 text-[#1d2554] font-semibold">Unidades:</h2>
