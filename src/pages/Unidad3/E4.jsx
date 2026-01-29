@@ -1,3 +1,4 @@
+import CodeBox from "../../components/CodeBox";
 import ExerciseLayout from "../../components/ExerciseLayout";
 
 function Ejercicio4() {
@@ -10,6 +11,17 @@ function Ejercicio4() {
       </p>
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
+      <CodeBox title="Python">
+        año_nacimiento = <span className="function">int</span>(
+        <span className="function">input</span>("Por favor, ingresa tu año de
+        nacimiento: ")) <br />
+        año_consulta = <span className="function">int</span>(
+        <span className="function">input</span>("Por favor, ingresa el año en el
+        que querés saber tu edad: ")) <br />
+        edad = año_consulta - año_nacimiento <br />
+        <span className="function">print</span>( f"En el año
+        &#123;año_consulta&#125; tenías &#123;edad&#125; años.")
+      </CodeBox>
     </ExerciseLayout>
   );
 }

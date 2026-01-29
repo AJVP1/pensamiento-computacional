@@ -1,4 +1,5 @@
 import ExerciseLayout from "../../components/ExerciseLayout";
+import CodeBox from "../../components/CodeBox";
 
 function Ejercicio10() {
   return (
@@ -9,6 +10,13 @@ function Ejercicio10() {
       </p>
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
+      <CodeBox title="Python">
+        palabra = <span className="function">input</span>("Ingresa una palabra:
+        ")
+        <br />
+        <span className="function">print</span>&#40;"La cantidad de letras es:",
+        <span className="function">len</span>&#40;palabra&#41;&#41;
+      </CodeBox>
     </ExerciseLayout>
   );
 }

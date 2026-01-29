@@ -1,3 +1,4 @@
+import CodeBox from "../../components/CodeBox";
 import ExerciseLayout from "../../components/ExerciseLayout";
 
 function Ejercicio2() {
@@ -13,6 +14,28 @@ function Ejercicio2() {
       </p>
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
+      <CodeBox title="Python">
+        numero1 = <span className="function">int</span>(
+        <span className="function">input</span>("Ingresa el primer entero: "))
+        <br />
+        numero2 = <span className="function">int</span>(
+        <span className="function">input</span>("Ingresa el segundo entero: "))
+        <br />
+        <span className="function">print</span>(numero1 + numero2){" "}
+        <span className="comment"> # Suma</span>
+        <br />
+        <span className="function">print</span>(numero1 - numero2){" "}
+        <span className="comment"> # Resta</span>
+        <br />
+        <span className="function">print</span>(numero1 * numero2){" "}
+        <span className="comment"> # Multiplicación</span>
+        <br />
+        <span className="function">print</span>(numero1 // numero2){" "}
+        <span className="comment"> # División entera</span>
+        <br />
+        <span className="function">print</span>(numero1 % numero2){" "}
+        <span className="comment"> # Resto</span>
+      </CodeBox>
     </ExerciseLayout>
   );
 }

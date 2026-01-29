@@ -908,6 +908,12 @@ const Unidad3 = () => {
         >
           Ejercicio 11
         </Link>
+        <Link
+          to={`/tipos-datos-expresiones-funciones/ejercicio-12`}
+          className="bg-[#1d2554] text-white px-4 py-2 rounded mt-4 hover:bg-[#374785] transition-colors"
+        >
+          Ejercicio 12
+        </Link>
       </ul>
       <Outlet />
       <hr className="mt-6" />

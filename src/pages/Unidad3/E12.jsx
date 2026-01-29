@@ -1,4 +1,5 @@
 import ExerciseLayout from "../../components/ExerciseLayout";
+import CodeBox from "../../components/CodeBox";
 
 function Ejercicio12() {
   return (
@@ -10,6 +11,16 @@ function Ejercicio12() {
       </p>
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
+      <CodeBox title="Python">
+        palabra = <span className="function">input</span>("Ingresa una palabra:
+        ")
+        <br />
+        palabra_sin_a = palabra.<span className="function">replace</span>(
+        <span className="string">'a'</span>, <span className="string">''</span>)
+        <br />
+        <span className="function">print</span>&#40;"Palabra sin 'a':",
+        palabra_sin_a&#41;
+      </CodeBox>
     </ExerciseLayout>
   );
 }
