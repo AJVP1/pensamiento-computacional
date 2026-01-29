@@ -10,23 +10,18 @@ function Ejercicio11() {
         suma, división, resta y multiplicación. ¿Y con más variables?
       </p>
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
-      <div class="code-box">
-        <div class="code-header">Python</div>
-        <pre>
-          <code>
-            numero1 = <span className="number">10</span>
-            <br />
-            numero2 = <span className="number">20</span>
-            <br />
-            numero3 = <span className="number">5</span>
-            <br />
-            resultado = (numero1 + numero2) / numero3 - numero2 * numero1
-            <br />
-            <span className="function">print</span>(resultado)
-            <span className="comment"> # Resultado de la operación</span>
-          </code>
-        </pre>
-      </div>
+      <CodeBox title="Python">
+        numero1 = <span className="number">10</span>
+        <br />
+        numero2 = <span className="number">20</span>
+        <br />
+        numero3 = <span className="number">5</span>
+        <br />
+        resultado = (numero1 + numero2) / numero3 - numero2 * numero1
+        <br />
+        <span className="function">print</span>(resultado)
+        <span className="comment"> # Resultado de la operación</span>
+      </CodeBox>
     </ExerciseLayout>
   );
 }

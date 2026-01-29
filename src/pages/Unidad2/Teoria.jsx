@@ -1,5 +1,6 @@
 // importamos Link para navegacion interna
 import { Link, Outlet } from "react-router-dom";
+import CodeBox from "../../components/CodeBox";
 
 const Unidad2 = () => {
   return (
@@ -250,16 +251,11 @@ const Unidad2 = () => {
         una información constante; por lo tanto, deberá usar la función print()
         para mostrar por pantalla.
       </p>
-      <div class="code-box">
-        <div class="code-header">Python</div>
-        <pre>
-          <code>
-            <span className="function">print</span>(
-            <span className="string">"Hola Mundo"</span>)
-            <span className="comment"> # Hola Mundo</span>
-          </code>
-        </pre>
-      </div>
+      <CodeBox title="Python">
+        <span className="function">print</span>(
+        <span className="string">"Hola Mundo"</span>)
+        <span className="comment"> # Hola Mundo</span>
+      </CodeBox>
 
       <p className="mt-2">
         Observemos que en el print(), el texto a mostrar se coloca como
@@ -270,29 +266,19 @@ const Unidad2 = () => {
       <p className="mt-2">
         Vamos a escribir un programa que muestre la edad de Juan, que es 30:
       </p>
-      <div class="code-box">
-        <div class="code-header">Python</div>
-        <pre>
-          <code>
-            <span className="function">print</span>(
-            <span className="string">"La edad de Juan es 30"</span>)
-            <span className="comment"> # La edad de Juan es 30</span>
-          </code>
-        </pre>
-      </div>
+      <CodeBox title="Python">
+        <span className="function">print</span>(
+        <span className="string">"La edad de Juan es 30"</span>)
+        <span className="comment"> # La edad de Juan es 30</span>
+      </CodeBox>
 
       <p className="mt-2">Otra forma de hacerlo es así</p>
-      <div class="code-box">
-        <div class="code-header">Python</div>
-        <pre>
-          <code>
-            oracion = <span className="string">"La edad de Juan es 30"</span>
-            <br />
-            <span className="function">print</span>(oracion)
-            <span className="comment"> # La edad de Juan es 30</span>
-          </code>
-        </pre>
-      </div>
+      <CodeBox title="Python">
+        oracion = <span className="string">"La edad de Juan es 30"</span>
+        <br />
+        <span className="function">print</span>(oracion)
+        <span className="comment"> # La edad de Juan es 30</span>
+      </CodeBox>
 
       {/* Practica */}
       <h3 className="text-2xl font-semibold text-[#1d2554] mt-6">Práctica</h3>

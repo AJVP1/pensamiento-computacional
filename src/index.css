@@ -44,6 +44,8 @@ body {
   border-radius: 12px;
   margin: 24px 0;
   overflow: hidden;
+  width: 80%;
+  margin: 24px auto;
 }
 
 .code-header {

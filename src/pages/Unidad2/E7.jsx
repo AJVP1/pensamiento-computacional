@@ -1,3 +1,4 @@
+import CodeBox from "../../components/CodeBox";
 import ExerciseLayout from "../../components/ExerciseLayout";
 
 function Ejercicio7() {
@@ -12,15 +13,10 @@ function Ejercicio7() {
         mundo!”) y darle play (Run).
       </p>
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
-      <div class="code-box">
-        <div class="code-header">Python</div>
-        <pre>
-          <code>
-            <span className="function">print</span>("¡Hola mundo!")
-            <span className="comment"> # ¡Hola mundo!</span>
-          </code>
-        </pre>
-      </div>
+      <CodeBox title="Python">
+        <span className="function">print</span>("¡Hola mundo!")
+        <span className="comment"> # ¡Hola mundo!</span>
+      </CodeBox>
     </ExerciseLayout>
   );
 }
