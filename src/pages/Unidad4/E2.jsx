@@ -6,19 +6,15 @@ function Ejercicio2() {
     <ExerciseLayout number={2}>
       <h3 className="text-2xl font-semibold mt-4">Enunciado</h3>
       <p className="mt-2">
-        Crear un programa que le solicite al usuario un entero y lo imprima por
-        pantalla. Recordá que podés usar las funciones input (para solicitar
-        información) y print para mostrar información.
+        Repetir el punto anterior pero con la expresión que determina que una
+        letra NO es vocal
       </p>
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        numero = <span className="function">int</span>(
-        <span className="function">input</span>("Por favor, ingresa un entero:
-        "))
+        esNoVocal = 'b' not in 'aeiou'
         <br />
-        <span className="function">print</span>("El número ingresado es:",
-        numero)
+        <span className="function">print</span>(esNoVocal)
       </CodeBox>
     </ExerciseLayout>
   );

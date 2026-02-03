@@ -6,19 +6,26 @@ function Ejercicio8() {
     <ExerciseLayout number={8}>
       <h3 className="text-2xl font-semibold mt-4">Enunciado</h3>
       <p className="mt-2">
-        Crear un programa que le solicite al usuario un entero y lo imprima por
-        pantalla. Recordá que podés usar las funciones input (para solicitar
-        información) y print para mostrar información.
+        Se quiere hacer un programa para enseñar a unos niños a contar. Crear
+        una función que reciba un número entero e imprima por pantalla los
+        números del 1 hasta ese número con la estructura de control iterativa
+        for
       </p>
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        numero = <span className="function">int</span>(
-        <span className="function">input</span>("Por favor, ingresa un entero:
-        "))
+        <span className="keyword">def</span> contar_hasta(n):
         <br />
-        <span className="function">print</span>("El número ingresado es:",
-        numero)
+        &nbsp;&nbsp;<span className="keyword">for</span> i{" "}
+        <span className="keyword">in </span>
+        <span className="function">range</span>(1, n + 1):
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="function">print</span>(i)
+        <br />
+        <br />
+        # Ejemplo de uso
+        <br />
+        contar_hasta(5) # Imprime los números del 1 al 5
       </CodeBox>
     </ExerciseLayout>
   );

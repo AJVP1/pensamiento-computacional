@@ -6,19 +6,28 @@ function Ejercicio4() {
     <ExerciseLayout number={4}>
       <h3 className="text-2xl font-semibold mt-4">Enunciado</h3>
       <p className="mt-2">
-        Crear un programa que le solicite al usuario un entero y lo imprima por
-        pantalla. Recordá que podés usar las funciones input (para solicitar
-        información) y print para mostrar información.
+        Crear una función que dado un número, devuelva su valor absoluto. El
+        valor absoluto de un número es el mismo número sin considerar el signo.
       </p>
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        numero = <span className="function">int</span>(
-        <span className="function">input</span>("Por favor, ingresa un entero:
-        "))
+        <span className="keyword">def</span> valor_absoluto(numero):
         <br />
-        <span className="function">print</span>("El número ingresado es:",
-        numero)
+        &nbsp;&nbsp;<span className="keyword">if</span> numero &lt; 0:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;return -numero
+        <br />
+        &nbsp;&nbsp;<span className="keyword">else</span>:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;return numero
+        <br />
+        <br />
+        # Ejemplo de uso
+        <br />
+        <span className="function">print</span>(valor_absoluto(-5)) # Imprime 5
+        <br />
+        <span className="function">print</span>(valor_absoluto(3)) # Imprime 3
       </CodeBox>
     </ExerciseLayout>
   );

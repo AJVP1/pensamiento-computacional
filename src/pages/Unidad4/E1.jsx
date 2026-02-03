@@ -6,19 +6,15 @@ function Ejercicio1() {
     <ExerciseLayout number={1}>
       <h3 className="text-2xl font-semibold mt-4">Enunciado</h3>
       <p className="mt-2">
-        Crear un programa que le solicite al usuario un entero y lo imprima por
-        pantalla. Recordá que podés usar las funciones input (para solicitar
-        información) y print para mostrar información.
+        Escribir la expresión para saber si un número es más grande que otro.
+        Guardarla en una variable de tipo bool e imprimirla por pantalla para
+        ver su valor.
       </p>
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        numero = <span className="function">int</span>(
-        <span className="function">input</span>("Por favor, ingresa un entero:
-        "))
-        <br />
-        <span className="function">print</span>("El número ingresado es:",
-        numero)
+        esMayor = 5 &gt; 3<br />
+        <span className="function">print</span>(esMayor)
       </CodeBox>
     </ExerciseLayout>
   );

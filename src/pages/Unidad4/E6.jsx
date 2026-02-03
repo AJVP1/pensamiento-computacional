@@ -6,19 +6,31 @@ function Ejercicio6() {
     <ExerciseLayout number={6}>
       <h3 className="text-2xl font-semibold mt-4">Enunciado</h3>
       <p className="mt-2">
-        Crear un programa que le solicite al usuario un entero y lo imprima por
-        pantalla. Recordá que podés usar las funciones input (para solicitar
-        información) y print para mostrar información.
+        Escribir código que dado dos enteros, determine si la suma de ambos da
+        menos que 100. Si la suma de ambos es menor a 100, calcular cuánto falta
+        para llegar a 100 y mostrar por pantalla un mensaje con ese valor. Si la
+        suma es mayor a 100, mostrar un mensaje diciendo “Llega a 100”.
       </p>
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        numero = <span className="function">int</span>(
-        <span className="function">input</span>("Por favor, ingresa un entero:
-        "))
+        numero1 = 45
         <br />
-        <span className="function">print</span>("El número ingresado es:",
-        numero)
+        numero2 = 30
+        <br />
+        suma = numero1 + numero2
+        <br />
+        <br />
+        <span className="keyword">if</span> suma &lt; 100:
+        <br />
+        &nbsp;&nbsp;faltante = 100 - suma
+        <br />
+        &nbsp;&nbsp;<span className="function">print</span>("Faltan", faltante,
+        "para llegar a 100.")
+        <br />
+        <span className="keyword">else</span>:
+        <br />
+        &nbsp;&nbsp;<span className="function">print</span>("Llega a 100.")
       </CodeBox>
     </ExerciseLayout>
   );
