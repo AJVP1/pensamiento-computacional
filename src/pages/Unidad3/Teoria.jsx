@@ -112,10 +112,9 @@ const Unidad3 = () => {
         </li>
       </ul>
 
-      <h4 className="text-2xl font-semibold text-[#1d2554] mt-6">
+      <h4 className="mt-6">
         <strong>2. Tipos de datos</strong>
       </h4>
-      <hr />
       <h5 className="mt-6">
         <em>2.1 Datos simples</em>
       </h5>
@@ -572,7 +571,7 @@ const Unidad3 = () => {
         </span>
       </CodeBox>
 
-      <h4 className="text-2xl font-semibold text-[#1d2554] mt-6">
+      <h4 className="mt-6">
         <strong>3. Funciones</strong>
       </h4>
       <p className="mt-2">
@@ -692,8 +691,8 @@ const Unidad3 = () => {
         sentencias y manejar sus datos se denomina ámbito de la función.
       </p>
 
-      <h4 className="text-2xl font-semibold text-[#1d2554] mt-6">
-        <strong>Más funciones predefinidas de python</strong>
+      <h4 className="mt-6">
+        <strong>Más funciones predefinidas de Python</strong>
       </h4>
       <table className="w-9/10 mx-auto border-collapse border border-gray-300 mt-4 rounded-2xl overflow-hidden shadow-lg">
         <thead>
