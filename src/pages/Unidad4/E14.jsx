@@ -6,19 +6,46 @@ function Ejercicio14() {
     <ExerciseLayout number={14}>
       <h3 className="text-2xl font-semibold mt-4">Enunciado</h3>
       <p className="mt-2">
-        Crear un programa que le solicite al usuario un entero y lo imprima por
-        pantalla. Recordá que podés usar las funciones input (para solicitar
-        información) y print para mostrar información.
+        Crear una función que reciba un número entero e imprima los números
+        primos entre 0 y el número ingresado. AYUDA: un número es primo cuando
+        solamente es divisible por sí mismo y por 1, es decir que para ver si es
+        primo hay que ver que el módulo (%) de ese número con los anteriores
+        hasta el 1 (sin incluirlo) sea distinto de 0, o sea que no sea
+        divisible.
       </p>
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        numero = <span className="function">int</span>(
-        <span className="function">input</span>("Por favor, ingresa un entero:
-        "))
+        <span className="keyword">def</span> imprimir_primos(numero):
         <br />
-        <span className="function">print</span>("El número ingresado es:",
-        numero)
+        <br />
+        &nbsp;&nbsp;<span className="keyword">if</span> numero &lt; 2:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="function">print</span>("No hay
+        números primos menores que 2.")
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">return</span>
+        <br />
+        <br />
+        &nbsp;&nbsp;<span className="keyword">if</span> numero == 2:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="function">print</span>(2)
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">return</span>
+        <br />
+        <br />
+        &nbsp;&nbsp;<span className="keyword">for</span> i{" "}
+        <span className="keyword">in</span>{" "}
+        <span className="function">range</span>(2, numero):
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">if</span> numero % i
+        == 0:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <span className="keyword">print</span>(i)
+        <br />
+        <br />
+        imprimir_primos(10)
       </CodeBox>
     </ExerciseLayout>
   );

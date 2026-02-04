@@ -6,19 +6,40 @@ function Ejercicio13() {
     <ExerciseLayout number={13}>
       <h3 className="text-2xl font-semibold mt-4">Enunciado</h3>
       <p className="mt-2">
-        Crear un programa que le solicite al usuario un entero y lo imprima por
-        pantalla. Recordá que podés usar las funciones input (para solicitar
-        información) y print para mostrar información.
+        Se tiene una máquina de sacar juguetes que funciona cuando se ingresa
+        una determinada cantidad de fichas, y se quiere hacer una función que
+        imite ese comportamiento.
       </p>
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        numero = <span className="function">int</span>(
-        <span className="function">input</span>("Por favor, ingresa un entero:
-        "))
+        <span className="keyword">def</span> sacar_juguete(fichas):
         <br />
-        <span className="function">print</span>("El número ingresado es:",
-        numero)
+        &nbsp;&nbsp;<span className="keyword">while</span> fichas &lt;= 3:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="function">print</span>("Ingresa
+        tres fichas para comenzar.")
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;esFicha =
+        <span className="function"> input</span>( "Escribe F para ingresar una
+        ficha: ")
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">if</span> esFicha ==
+        "F":
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;fichas += 1
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">else</span>:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <span className="function">print</span>("Por favor, solo ingresa fichas
+        reales (F).")
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="function">print</span>("Faltan
+        ", 3 - fichas, "fichas.")
+        <br />
+        <br />
+        sacar_juguete(total_fichas)
       </CodeBox>
     </ExerciseLayout>
   );
