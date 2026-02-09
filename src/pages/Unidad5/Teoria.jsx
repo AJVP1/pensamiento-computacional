@@ -743,6 +743,72 @@ const Unidad3 = () => {
         </tbody>
       </table>
 
+      <h5 className="mt-6 text-sm md:text-base lg:text-lg">
+        <em>1.6 Map</em>
+      </h5>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        map() aplica una función a cada elemento de una secuencia y devuelve un
+        iterador con los resultados. Es útil para transformar listas sin
+        escribir bucles explícitos. En Python 3, el resultado de map() es un
+        iterador, por eso muchas veces se convierte a lista con list().
+      </p>
+      <CodeBox title="Python">
+        numeros = [1, 2, 3, 4] <br />
+        dobles = <span className="function">map</span>(
+        <span className="function">lambda</span> x: x * 2, numeros) <br />
+        <span className="function">print</span>(
+        <span className="function">list</span>(dobles))
+        <span className="comment"># [2, 4, 6, 8]</span>
+        <br />
+      </CodeBox>
+
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        También puede usarse con funciones definidas por el usuario.
+      </p>
+      <CodeBox title="Python">
+        <span className="function">def</span> cuadrado(n): <br />
+        &nbsp;&nbsp;<span className="function">return</span> n * n <br />
+        resultado = <span className="function">map</span>(cuadrado, [2, 3, 4])
+        <br />
+        <span className="function">print</span>(
+        <span className="function">list</span>(resultado))
+        <span className="comment"># [4, 9, 16]</span>
+        <br />
+      </CodeBox>
+
+      <h5 className="mt-6 text-sm md:text-base lg:text-lg">
+        <em>1.7 Filter</em>
+      </h5>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        filter() selecciona los elementos de una secuencia que cumplen una
+        condición. Devuelve un iterador con los elementos que hacen que la
+        función de prueba sea verdadera. En Python 3, se suele convertir el
+        resultado a lista con list().
+      </p>
+      <CodeBox title="Python">
+        numeros = [1, 2, 3, 4, 5, 6] <br />
+        pares = <span className="function">filter</span>(
+        <span className="function">lambda</span> x: x % 2 == 0, numeros) <br />
+        <span className="function">print</span>(
+        <span className="function">list</span>(pares))
+        <span className="comment"># [2, 4, 6]</span>
+        <br />
+      </CodeBox>
+
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        También puede usarse con funciones definidas por el usuario.
+      </p>
+      <CodeBox title="Python">
+        <span className="function">def</span> es_mayor_que_3(n): <br />
+        &nbsp;&nbsp;<span className="function">return</span> n &gt; 3 <br />
+        resultado = <span className="function">filter</span>( es_mayor_que_3,
+        [1, 2, 3, 4, 5]) <br />
+        <span className="function">print</span>(
+        <span className="function">list</span>(resultado))
+        <span className="comment"># [4, 5]</span>
+        <br />
+      </CodeBox>
+
       {/* Practica */}
       <h3 className="text-2xl font-semibold text-[#1d2554] mt-6">Práctica</h3>
       <hr />
