@@ -20,8 +20,21 @@ function Ejercicio21() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        esMayor = 5 &gt; 3<br />
-        <span className="function">print</span>(esMayor)
+        invitados = ("Ana", "Juan", "Sofía", "Carlos")
+        <br />
+        <br />
+        <span className="keyword">def</span> eliminar_invitado(tupla, nombre):
+        <br />
+        &nbsp;&nbsp;x = list(tupla)
+        <br />
+        &nbsp;&nbsp;x.remove(nombre)
+        <br />
+        &nbsp;&nbsp;<span className="keyword">return</span> tuple(x)
+        <br />
+        <br />
+        nueva_lista = eliminar_invitado(invitados, "Sofía")
+        <br />
+        <span className="function">print</span>(nueva_lista)
       </CodeBox>
     </ExerciseLayout>
   );

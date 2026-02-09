@@ -24,8 +24,31 @@ function Ejercicio17() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        esMayor = 5 &gt; 3<br />
-        <span className="function">print</span>(esMayor)
+        ingredientes = ["tomate", "cebolla", "ajo", "pimiento"]
+        <br />
+        <br />
+        <span className="keyword">def</span> agregar_ingrediente(lista,
+        ingrediente):
+        <br />
+        <br />
+        &nbsp;&nbsp;<span className="keyword">if</span> ingrediente
+        <span className="keyword"> in</span> lista:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="function">print</span>("El
+        ingrediente", ingrediente, " ya se encuentra en la lista")
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">return</span>
+        <br />
+        <br />
+        &nbsp;&nbsp;lista.append(ingrediente)
+        <br />
+        &nbsp;&nbsp;<span className="function">print</span>("El ingrediente",
+        ingrediente, "se agregó a la lista")
+        <br />
+        <br />
+        agregar_ingrediente(ingredientes, "tomate")
+        <br />
+        agregar_ingrediente(ingredientes, "carne")
       </CodeBox>
     </ExerciseLayout>
   );

@@ -18,8 +18,21 @@ function Ejercicio18() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        esMayor = 5 &gt; 3<br />
-        <span className="function">print</span>(esMayor)
+        numeros = [1, 4, 6, 8]
+        <br />
+        <br />
+        <span className="keyword">def</span> insertar_en_orden(lista, numero):
+        <br />
+        &nbsp;&nbsp;lista.append(numero)
+        <br />
+        &nbsp;&nbsp;lista.sort()
+        <br />
+        &nbsp;&nbsp;<span className="keyword">return</span> lista
+        <br />
+        <br />
+        resultado = insertar_en_orden(numeros, 7)
+        <br />
+        <span className="function">print</span>(resultado)
       </CodeBox>
     </ExerciseLayout>
   );

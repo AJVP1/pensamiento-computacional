@@ -16,8 +16,21 @@ function Ejercicio20() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        esMayor = 5 &gt; 3<br />
-        <span className="function">print</span>(esMayor)
+        tareas = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+        <br />
+        tareas_manuel = []
+        <br />
+        <br />
+        <span className="keyword">for</span> tarea
+        <span className="keyword"> in</span> tareas:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">if</span> tarea % 2 ==
+        0:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;tareas_manuel.append(tarea)
+        <br />
+        <br />
+        <span className="function">print</span>(tareas_manuel)
       </CodeBox>
     </ExerciseLayout>
   );

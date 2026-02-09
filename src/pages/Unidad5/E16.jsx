@@ -13,8 +13,19 @@ function Ejercicio16() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        esMayor = 5 &gt; 3<br />
-        <span className="function">print</span>(esMayor)
+        texto = "Hola Mundo"
+        <br />
+        substring = "Mundo"
+        <br />
+        <br />
+        <span className="keyword">def</span> eliminar_substring(texto,
+        substring):
+        <br />
+        &nbsp;&nbsp;return texto.replace(substring, "")
+        <br />
+        <br />
+        <span className="function">print</span>( eliminar_substring(texto,
+        substring))
       </CodeBox>
     </ExerciseLayout>
   );

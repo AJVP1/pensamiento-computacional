@@ -11,8 +11,14 @@ function Ejercicio15() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        esMayor = 5 &gt; 3<br />
-        <span className="function">print</span>(esMayor)
+        texto = "Hola Mundo"
+        <br />
+        <span className="keyword">def</span> invertir_texto(texto):
+        <br />
+        &nbsp;&nbsp;<span className="keyword">return</span> texto[::-1]
+        <br />
+        <br />
+        <span className="function">print</span>(invertir_texto(texto))
       </CodeBox>
     </ExerciseLayout>
   );

@@ -15,8 +15,28 @@ function Ejercicio19() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        esMayor = 5 &gt; 3<br />
-        <span className="function">print</span>(esMayor)
+        lista_empanadas = ["carne", "jamón y queso", "carne", "humita", "jamón y
+        queso"]
+        <br />
+        lista_sin_repetidos = []
+        <br />
+        <br />
+        <span className="keyword">for</span> empanada
+        <span className="keyword"> in</span> lista_empanadas:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">if</span> empanada
+        <span className="keyword"> not in</span> lista_sin_repetidos:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lista_sin_repetidos.append(
+        empanada)
+        <br />
+        <br />
+        <br />
+        cantidad_gustos = <span className="function">len</span>
+        (lista_sin_repetidos)
+        <br />
+        <span className="function">print</span>("Cantidad de gustos
+        diferentes:", cantidad_gustos)
       </CodeBox>
     </ExerciseLayout>
   );
