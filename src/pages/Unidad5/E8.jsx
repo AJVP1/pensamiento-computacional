@@ -6,10 +6,21 @@ function Ejercicio8() {
     <ExerciseLayout number={8}>
       <h3 className="text-2xl font-semibold mt-4">Enunciado</h3>
       <p className="mt-2">
-        Escribir la expresión para saber si un número es más grande que otro.
-        Guardarla en una variable de tipo bool e imprimirla por pantalla para
-        ver su valor.
+        Se quiere guardar información de los siguientes países: Francia,
+        Argentina, Japón, Alemania, Perú.
       </p>
+      <ul className="mt-4 list-disc list-inside">
+        <li>
+          Crear una tupla para cada país que contenga su nombre, su capital y el
+          continente donde se encuentra.
+        </li>
+        <li>Guardar las tuplas en una lista.</li>
+        <li>
+          Hacer una función que reciba por parámetros la lista, e imprima la
+          información de cada país con el siguiente formato: <br /> País: nombre{" "}
+          <br /> Capital: capital <br /> Continente: continente.
+        </li>
+      </ul>
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">

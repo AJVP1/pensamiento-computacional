@@ -6,9 +6,11 @@ function Ejercicio12() {
     <ExerciseLayout number={12}>
       <h3 className="text-2xl font-semibold mt-4">Enunciado</h3>
       <p className="mt-2">
-        Escribir la expresión para saber si un número es más grande que otro.
-        Guardarla en una variable de tipo bool e imprimirla por pantalla para
-        ver su valor.
+        Se quiere hacer un sistema en la facultad para que un alumno pueda ir
+        guardando las materias que va haciendo. Para eso, crear una función que
+        le pregunte al usuario la materia que quiere almacenar, e ir guardando
+        la información en una lista hasta que ingrese una ‘X’. ¿Qué funciones de
+        listas no permiten insertar en una lista?
       </p>
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>

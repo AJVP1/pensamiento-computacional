@@ -6,9 +6,8 @@ function Ejercicio4() {
     <ExerciseLayout number={4}>
       <h3 className="text-2xl font-semibold mt-4">Enunciado</h3>
       <p className="mt-2">
-        Escribir la expresión para saber si un número es más grande que otro.
-        Guardarla en una variable de tipo bool e imprimirla por pantalla para
-        ver su valor.
+        Ordenar la secuencia del ejercicio anterior, e imprimirla por pantalla.
+        (ver funciones de listas)
       </p>
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
