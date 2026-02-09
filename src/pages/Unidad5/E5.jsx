@@ -12,8 +12,11 @@ function Ejercicio5() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        esMayor = 5 &gt; 3<br />
-        <span className="function">print</span>(esMayor)
+        persona = ("Juan", 25)
+        <br />
+        edad = persona[1]
+        <br />
+        <span className="function">print</span>(edad)
       </CodeBox>
     </ExerciseLayout>
   );

@@ -814,85 +814,85 @@ const Unidad3 = () => {
       <hr />
       <ul className="flex gap-2 flex-wrap">
         <Link
-          to={`/estructuras-control/ejercicio-1`}
+          to={`/tipos-datos-estructurados/ejercicio-1`}
           className="bg-[#1d2554] text-white px-4 py-2 rounded mt-4 hover:bg-[#374785] transition-colors"
         >
           Ejercicio 1
         </Link>
         <Link
-          to={`/estructuras-control/ejercicio-2`}
+          to={`/tipos-datos-estructurados/ejercicio-2`}
           className="bg-[#1d2554] text-white px-4 py-2 rounded mt-4 hover:bg-[#374785] transition-colors"
         >
           Ejercicio 2
         </Link>
         <Link
-          to={`/estructuras-control/ejercicio-3`}
+          to={`/tipos-datos-estructurados/ejercicio-3`}
           className="bg-[#1d2554] text-white px-4 py-2 rounded mt-4 hover:bg-[#374785] transition-colors"
         >
           Ejercicio 3
         </Link>
         <Link
-          to={`/estructuras-control/ejercicio-4`}
+          to={`/tipos-datos-estructurados/ejercicio-4`}
           className="bg-[#1d2554] text-white px-4 py-2 rounded mt-4 hover:bg-[#374785] transition-colors"
         >
           Ejercicio 4
         </Link>
         <Link
-          to={`/estructuras-control/ejercicio-5`}
+          to={`/tipos-datos-estructurados/ejercicio-5`}
           className="bg-[#1d2554] text-white px-4 py-2 rounded mt-4 hover:bg-[#374785] transition-colors"
         >
           Ejercicio 5
         </Link>
         <Link
-          to={`/estructuras-control/ejercicio-6`}
+          to={`/tipos-datos-estructurados/ejercicio-6`}
           className="bg-[#1d2554] text-white px-4 py-2 rounded mt-4 hover:bg-[#374785] transition-colors"
         >
           Ejercicio 6
         </Link>
         <Link
-          to={`/estructuras-control/ejercicio-7`}
+          to={`/tipos-datos-estructurados/ejercicio-7`}
           className="bg-[#1d2554] text-white px-4 py-2 rounded mt-4 hover:bg-[#374785] transition-colors"
         >
           Ejercicio 7
         </Link>
         <Link
-          to={`/estructuras-control/ejercicio-8`}
+          to={`/tipos-datos-estructurados/ejercicio-8`}
           className="bg-[#1d2554] text-white px-4 py-2 rounded mt-4 hover:bg-[#374785] transition-colors"
         >
           Ejercicio 8
         </Link>
         <Link
-          to={`/estructuras-control/ejercicio-9`}
+          to={`/tipos-datos-estructurados/ejercicio-9`}
           className="bg-[#1d2554] text-white px-4 py-2 rounded mt-4 hover:bg-[#374785] transition-colors"
         >
           Ejercicio 9
         </Link>
         <Link
-          to={`/estructuras-control/ejercicio-10`}
+          to={`/tipos-datos-estructurados/ejercicio-10`}
           className="bg-[#1d2554] text-white px-4 py-2 rounded mt-4 hover:bg-[#374785] transition-colors"
         >
           Ejercicio 10
         </Link>
         <Link
-          to={`/estructuras-control/ejercicio-11`}
+          to={`/tipos-datos-estructurados/ejercicio-11`}
           className="bg-[#1d2554] text-white px-4 py-2 rounded mt-4 hover:bg-[#374785] transition-colors"
         >
           Ejercicio 11
         </Link>
         <Link
-          to={`/estructuras-control/ejercicio-12`}
+          to={`/tipos-datos-estructurados/ejercicio-12`}
           className="bg-[#1d2554] text-white px-4 py-2 rounded mt-4 hover:bg-[#374785] transition-colors"
         >
           Ejercicio 12
         </Link>
         <Link
-          to={`/estructuras-control/ejercicio-13`}
+          to={`/tipos-datos-estructurados/ejercicio-13`}
           className="bg-[#1d2554] text-white px-4 py-2 rounded mt-4 hover:bg-[#374785] transition-colors"
         >
           Ejercicio 13
         </Link>
         <Link
-          to={`/estructuras-control/ejercicio-14`}
+          to={`/tipos-datos-estructurados/ejercicio-14`}
           className="bg-[#1d2554] text-white px-4 py-2 rounded mt-4 hover:bg-[#374785] transition-colors"
         >
           Ejercicio 14

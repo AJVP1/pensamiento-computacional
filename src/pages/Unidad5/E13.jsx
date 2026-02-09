@@ -28,8 +28,27 @@ function Ejercicio13() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        esMayor = 5 &gt; 3<br />
-        <span className="function">print</span>(esMayor)
+        lista_ticket1 = [("Detergente", 123), ("Jabón Líquido", 456)]
+        <br />
+        lista_ticket2 = [("Arroz", 50), ("Fideos", 80)]
+        <br /> <br />
+        <span className="keyword">def</span> calcular_total(ticket1, ticket2):
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;tickets = ticket1 + ticket2
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;total = 0
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">for</span> producto,
+        precio <span className="keyword">in</span> tickets:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;total += precio
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">return</span> total
+        <br />
+        <br />
+        total_ticket = calcular_total(lista_ticket1, lista_ticket2)
+        <br />
+        <span className="function">print</span>(total_ticket)
       </CodeBox>
     </ExerciseLayout>
   );

@@ -16,8 +16,11 @@ function Ejercicio9() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        esMayor = 5 &gt; 3<br />
-        <span className="function">print</span>(esMayor)
+        <span className="keyword">for</span> libro{" "}
+        <span className="keyword">in</span> lista_libros:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="function">print</span>(libro,
+        ":", lista_libros.count(libro))
       </CodeBox>
     </ExerciseLayout>
   );

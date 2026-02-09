@@ -13,9 +13,26 @@ function Ejercicio7() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        esMayor = 5 &gt; 3<br />
-        <span className="function">print</span>(esMayor)
+        persona1 = ("Juan", 25)
+        <br />
+        persona2 = ("María", 30)
+        <br />
+        persona3 = ("Pedro", 20)
+        <br />
+        lista_personas = [persona1, persona2, persona3]
+        <br />
+        <span className="function">print</span>(lista_personas)
       </CodeBox>
+
+      <p className="mt-4">
+        Guardar las tuplas en una lista nos permite organizarlas de manera más
+        eficiente y acceder a ellas de forma más sencilla. En lugar de tener
+        variables separadas para cada persona, podemos almacenar todas las
+        tuplas en una sola lista, lo que facilita la gestión y manipulación de
+        los datos. Además, podemos recorrer la lista para realizar operaciones
+        sobre cada tupla, como imprimir la información de cada persona o
+        realizar cálculos con sus edades.
+      </p>
     </ExerciseLayout>
   );
 }

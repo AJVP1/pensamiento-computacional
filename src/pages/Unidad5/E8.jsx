@@ -24,8 +24,38 @@ function Ejercicio8() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        esMayor = 5 &gt; 3<br />
-        <span className="function">print</span>(esMayor)
+        francia = ("Francia", "París", "Europa")
+        <br />
+        argentina = ("Argentina", "Buenos Aires", "América")
+        <br />
+        japon = ("Japón", "Tokio", "Asia")
+        <br />
+        alemania = ("Alemania", "Berlín", "Europa")
+        <br />
+        peru = ("Perú", "Lima", "América")
+        <br />
+        <br />
+        paises = [francia, argentina, japon, alemania, peru]
+        <br />
+        <br />
+        <span className="keyword">def</span> imprimir_paises(lista):
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">for</span> pais{" "}
+        <span className="keyword">in</span> lista:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;nombre, capital,
+        continente = pais
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print("País:", nombre)
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print("Capital:",
+        capital)
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print("Continente:",
+        continente)
+        <br />
+        <br />
+        imprimir_paises(paises)
       </CodeBox>
     </ExerciseLayout>
   );

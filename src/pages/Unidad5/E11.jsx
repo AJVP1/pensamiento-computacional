@@ -17,8 +17,12 @@ function Ejercicio11() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        esMayor = 5 &gt; 3<br />
-        <span className="function">print</span>(esMayor)
+        <span className="function">def</span> formatear(lista):
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;lista.reverse()
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="function">print</span>(" "
+        <span className="function">join</span>(reverso))
       </CodeBox>
     </ExerciseLayout>
   );

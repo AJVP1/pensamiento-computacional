@@ -12,8 +12,20 @@ function Ejercicio10() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        esMayor = 5 &gt; 3<br />
-        <span className="function">print</span>(esMayor)
+        lista = <span className="function">list</span>(
+        <span className="function">range</span>(1, 11))
+        <br />
+        <br />
+        cuadrados = []
+        <br />
+        <br />
+        <span className="keyword">for</span> numero{" "}
+        <span className="keyword">in</span> lista:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;cuadrados.append(numero ** 2)
+        <br />
+        <br />
+        <span className="function">print</span>(cuadrados)
       </CodeBox>
     </ExerciseLayout>
   );
