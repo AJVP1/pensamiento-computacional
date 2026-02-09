@@ -3,6 +3,6 @@ import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
-  base: "/", // dominio propio (microeconomia2.com)
+  base: "/", // dominio propio
   plugins: [react(), tailwindcss()],
 });

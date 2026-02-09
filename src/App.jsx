@@ -6,6 +6,7 @@ import Header from "./components/Header";
 import Router2 from "./components/Router2";
 import Router3 from "./components/Router3";
 import Router4 from "./components/Router4";
+import Router5 from "./components/Router5";
 
 // importar paginas
 import Bienvenida from "./pages/Bienvenida";
@@ -13,6 +14,7 @@ import Introduccion from "./pages/Introduccion";
 import Unidad2 from "./pages/Unidad2/Teoria";
 import Unidad3 from "./pages/Unidad3/Teoria";
 import Unidad4 from "./pages/Unidad4/Teoria";
+import Unidad5 from "./pages/Unidad5/Teoria";
 
 // importar auth
 import { AuthProvider, AuthRoute } from "./auth/auth";
@@ -60,6 +62,17 @@ function App() {
             }
           >
             <Route path=":slug" element={<Router4 />} />
+          </Route>
+
+          <Route
+            path="/tipos-datos-estructurados"
+            element={
+              <AuthRoute>
+                <Unidad5 />
+              </AuthRoute>
+            }
+          >
+            <Route path=":slug" element={<Router5 />} />
           </Route>
 
           <Route path="/login" element={<LoginPage />} />
