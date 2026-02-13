@@ -3,19 +3,18 @@ import { Link, Outlet } from "react-router-dom";
 import CodeBox from "../../components/CodeBox";
 
 const Unidad3 = () => {
-  const ejercicios = Array.from({ length: 22 }, (_, i) => i + 1);
+  const ejercicios = Array.from({ length: 29 }, (_, i) => i + 1);
 
   return (
     <section className="bg-[#fafafa] max-w-270 mx-auto p-6">
       <h2 className="text-4xl font-bold text-center text-[#1d2554] mt-6">
         Estructuras de datos
       </h2>
-
       <h3 className="text-2xl font-semibold text-[#1d2554] mt-6">
         <strong>Teoría</strong>
       </h3>
       <hr />
-      <h4 className="mt-6">
+      <h4 className="mt-6 text-sm md:text-base lg:text-lg">
         <strong>1. Secuencias</strong>
       </h4>
       <p className="mt-2 text-sm md:text-base lg:text-lg">
@@ -33,7 +32,6 @@ const Unidad3 = () => {
         <li>Tuplas</li>
         <li>Listas</li>
       </ul>
-
       <h5 className="mt-6 text-sm md:text-base lg:text-lg">
         <em>1.1 Rangos</em>
       </h5>
@@ -89,7 +87,6 @@ const Unidad3 = () => {
           Si el paso es negativo, la secuencia se genera en orden descendente.
         </li>
       </ul>
-
       <h5 className="mt-6 text-sm md:text-base lg:text-lg">
         <em>1.2 Cadenas de texto (string)</em>
       </h5>
@@ -353,7 +350,6 @@ const Unidad3 = () => {
           </tr>
         </tbody>
       </table>
-
       <h5 className="mt-6 text-sm md:text-base lg:text-lg">
         <em>1.3 Tuplas</em>
       </h5>
@@ -378,7 +374,6 @@ const Unidad3 = () => {
         </span>
         <br />
       </CodeBox>
-
       <h5 className="mt-6 text-sm md:text-base lg:text-lg">
         <em>1.4 Listas</em>
       </h5>
@@ -589,7 +584,6 @@ const Unidad3 = () => {
         </span>
         <br />
       </CodeBox>
-
       <h5 className="mt-6 text-sm md:text-base lg:text-lg">
         <em>1.5 Operadores de secuencias</em>
       </h5>
@@ -744,7 +738,6 @@ const Unidad3 = () => {
           </tr>
         </tbody>
       </table>
-
       <h5 className="mt-6 text-sm md:text-base lg:text-lg">
         <em>1.6 Map</em>
       </h5>
@@ -763,7 +756,6 @@ const Unidad3 = () => {
         <span className="comment"># [2, 4, 6, 8]</span>
         <br />
       </CodeBox>
-
       <p className="mt-2 text-sm md:text-base lg:text-lg">
         También puede usarse con funciones definidas por el usuario.
       </p>
@@ -777,7 +769,6 @@ const Unidad3 = () => {
         <span className="comment"># [4, 9, 16]</span>
         <br />
       </CodeBox>
-
       <h5 className="mt-6 text-sm md:text-base lg:text-lg">
         <em>1.7 Filter</em>
       </h5>
@@ -796,7 +787,6 @@ const Unidad3 = () => {
         <span className="comment"># [2, 4, 6]</span>
         <br />
       </CodeBox>
-
       <p className="mt-2 text-sm md:text-base lg:text-lg">
         También puede usarse con funciones definidas por el usuario.
       </p>
@@ -810,7 +800,232 @@ const Unidad3 = () => {
         <span className="comment"># [4, 5]</span>
         <br />
       </CodeBox>
-
+      <h4 className="mt-6 text-sm md:text-base lg:text-lg">
+        <strong>2. Diccionarios</strong>
+      </h4>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        Las listas son estructuras de datos flexibles que permiten acceder a sus
+        elementos mediante su posición. Si no se conoce la posición de un dato,
+        es necesario recorrer la lista elemento por elemento, ya que el valor
+        almacenado no guarda relación con su ubicación. Cuando se necesita
+        acceder a la información por contenido y no por posición, los
+        diccionarios de Python resultan más adecuados, ya que permiten un acceso
+        más directo y eficiente.
+      </p>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        Un diccionario (dict) permite asociar una clave con un conjunto de datos
+        y acceder directamente a un valor mediante su clave, sin necesidad de
+        conocer su posición. Los elementos se almacenan según el resultado de
+        aplicar una función hash a la clave, por lo que se considera una
+        estructura hashable o de acceso hash. En otros lenguajes se denomina
+        arreglo asociativo, mapa o tabla hash. A diferencia de la búsqueda
+        secuencial en listas, cuyo tiempo aumenta con el tamaño, la búsqueda en
+        un diccionario tiende a mantener un tiempo constante. En Python se
+        representa como pares clave:valor dentro de llaves.
+      </p>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">Ejemplos:</p>
+      <CodeBox title="Python">
+        diccionario = {"{"}"nombre": "Armando", "edad": 25, "ciudad": "Buenos
+        Aires"{"}"}
+        <br />
+        valor = diccionario["nombre"] <br />
+        <span className="comment">
+          # Accede al valor asociado a la clave "nombre" (valor "Armando")
+        </span>
+        <br />
+      </CodeBox>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        El tipo dict es mutable. Podemos agregar o quitar elementos. Para sumar
+        un elemento no necesitamos hacer lugar como en las listas. Simplemente
+        asignamos el par clave:valor y listo! Pero si la clave ya existía, el
+        valor anterior es pisado.
+      </p>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        Las claves de un diccionario pueden ser números, booleanos, cadenas,
+        tuplas y cualquier tipo inmutable, ya que si cambiaran alteraría el
+        resultado de la función hash y su ubicación en memoria. Los valores
+        asociados a las claves pueden ser de cualquier tipo, tanto simples como
+        estructurados, incluyendo listas y otros diccionarios. Un diccionario
+        admite heterogeneidad tanto en los tipos de claves (siempre que sean
+        inmutables) como en los valores.
+      </p>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        Ya sabemos que un Diccionario organiza su información de acuerdo a la
+        dirección obtenida al aplicar la función Hash a sus claves. O sea que no
+        podemos decirle en qué posición irá cada una de ellas. Normalmente
+        cuando cargamos un diccionario y luego lo recorremos con un bucle, las
+        claves aparecen en el orden en que fueron guardadas.
+      </p>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        Pero ¿Y si en realidad queremos ver toda la información, pero ordenada
+        por el valor de la clave?
+      </p>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        En realidad, lo que podemos hacer es armar una lista de claves,
+        ordenarla, y luego emplear esa lista para acceder a los datos del
+        diccionario.
+      </p>
+      <CodeBox title="Python">
+        diccionario = {"{"}"nombre": "Armando", "edad": 25, "ciudad": "Buenos
+        Aires"{"}"} <br />
+        dicciOrden=sorted(diccionario) <br />
+        for pers in dicciOrden: print(pers, diccionario[pers]) <br />
+        <span className="comment">
+          # Imprime las claves y valores ordenados por clave
+        </span>
+        <br />
+      </CodeBox>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        Métodos para diccionarios:
+      </p>
+      <table className="w-9/10 mx-auto border-collapse border border-gray-300 mt-4 mb-6 rounded-2xl overflow-hidden shadow-md">
+        <thead>
+          <tr className="bg-gray-200">
+            <th className="border border-gray-300 px-4 py-2 text-left">
+              Operador
+            </th>
+            <th className="border border-gray-300 px-4 py-2 text-left">
+              Descripción
+            </th>
+            <th className="border border-gray-300 px-4 py-2 text-left">
+              Ejemplo
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">d.keys()</td>
+            <td className="border border-gray-300 px-4 py-2">
+              Devuelve una vista con las claves del diccionario.
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              {"{"}"a": 1, "b": 2{"}"}.keys() → dict_keys(["a", "b"])
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">d.values()</td>
+            <td className="border border-gray-300 px-4 py-2">
+              Devuelve una vista con los valores del diccionario.
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              {"{"}"a": 1, "b": 2{"}"}.values() → dict_values([1, 2])
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">d.items()</td>
+            <td className="border border-gray-300 px-4 py-2">
+              Devuelve una vista con los pares (clave, valor).
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              {"{"}"a": 1, "b": 2{"}"}.items() → dict_items([("a", 1), ("b",
+              2)])
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">d.get(k, def)</td>
+            <td className="border border-gray-300 px-4 py-2">
+              Devuelve el valor de la clave k o def si no existe.
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              {"{"}"a": 1{"}"}.get("b", 0) → 0
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">
+              d.setdefault(k, def)
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              Devuelve el valor de k y la crea con def si no existe.
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              d = {"{"}"a": 1{"}"}; d.setdefault("b", 2) → 2
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">d.update(otro)</td>
+            <td className="border border-gray-300 px-4 py-2">
+              Actualiza el diccionario con pares de otro dict o iterable.
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              d = {"{"}"a": 1{"}"}; d.update({"{"}"b": 2{"}"})
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">d.pop(k, def)</td>
+            <td className="border border-gray-300 px-4 py-2">
+              Elimina la clave k y devuelve su valor (o def).
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              d = {"{"}"a": 1{"}"}; d.pop("a") → 1
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">d.popitem()</td>
+            <td className="border border-gray-300 px-4 py-2">
+              Elimina y devuelve el último par (clave, valor).
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              d = {"{"}"a": 1, "b": 2{"}"}; d.popitem() → ("b", 2)
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">d.clear()</td>
+            <td className="border border-gray-300 px-4 py-2">
+              Elimina todos los elementos del diccionario.
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              d = {"{"}"a": 1{"}"}; d.clear() → {}
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">d.copy()</td>
+            <td className="border border-gray-300 px-4 py-2">
+              Devuelve una copia superficial del diccionario.
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              d = {"{"}"a": 1{"}"}; d.copy() → {"{"}"a": 1{"}"}
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">
+              dict.fromkeys(keys, val)
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              Crea un diccionario con claves y un valor común.
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              dict.fromkeys(["a", "b"], 0) → {"{"}"a": 0, "b": 0{"}"}
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">len(d)</td>
+            <td className="border border-gray-300 px-4 py-2">
+              Devuelve la cantidad de pares clave:valor del diccionario.
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              len({"{"}"a": 1, "b": 2{"}"}) = 2
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">k in d</td>
+            <td className="border border-gray-300 px-4 py-2">
+              Verifica si la clave k existe en el diccionario.
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              "a" in {"{"}"a": 1, "b": 2{"}"} → True
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">del d[k]</td>
+            <td className="border border-gray-300 px-4 py-2">
+              Elimina la clave k y su valor.
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              d = {"{"}"a": 1{"}"}; del d["a"]
+            </td>
+          </tr>
+        </tbody>
+      </table>
       {/* Practica */}
       <h3 className="text-2xl font-semibold text-[#1d2554] mt-6">Práctica</h3>
       <hr />
