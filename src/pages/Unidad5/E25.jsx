@@ -27,32 +27,36 @@ function Ejercicio25() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        invitados_1 = ("Ana", "Juan", "Sofía", "Carlos")
+        ticket = [ <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"{"}"producto":
+        "Leche", "cantidad": 2, "precio_unitario": 50.0{"}"},
         <br />
-        invitados_2 = ("Lucía", "Pedro", "Sofía", "Carlos")
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"{"}"producto": "Pan",
+        "cantidad": 1, "precio_unitario": 30.0{"}"},
         <br />
-        lista_completa = []
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"{"}"producto":
+        "Huevos", "cantidad": 12, "precio_unitario": 5.0{"}"},
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"{"}"producto":
+        "Queso", "cantidad": 1, "precio_unitario": 80.0{"}"}
+        <br />
+        ] <br /> <br />
+        <span className="keyword">def</span> calcular_total(ticket):
+        <br />
+        &nbsp;&nbsp;total = 0
+        <br />
+        &nbsp;&nbsp;<span className="keyword">for</span> item{" "}
+        <span className="keyword">in</span> ticket:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;total += item["cantidad"] *
+        item["precio_unitario"]
+        <br />
+        &nbsp;&nbsp;<span className="keyword">return</span> total
         <br />
         <br />
-        <span className="keyword">def</span> combinar_tuplas(tupla1, tupla2):
+        total_a_pagar = calcular_total(ticket)
         <br />
-        &nbsp;&nbsp;invitados_totales = tupla1 + tupla2
-        <br />
-        &nbsp;&nbsp;<span className="keyword">for</span> i{" "}
-        <span className="keyword">in</span> invitados_totales:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">if</span> i{" "}
-        <span className="keyword">not in</span> lista_completa:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lista_completa.append(i)
-        <br />
-        &nbsp;&nbsp;<span className="keyword">return</span>{" "}
-        tuple(lista_completa)
-        <br />
-        <br />
-        invitados_totales = combinar_tuplas(invitados_1, invitados_2)
-        <br />
-        <span className="function">print</span>(invitados_totales)
+        <span className="function">print</span>(total_a_pagar)
       </CodeBox>
     </ExerciseLayout>
   );

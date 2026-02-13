@@ -17,32 +17,23 @@ function Ejercicio24() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        invitados_1 = ("Ana", "Juan", "Sofía", "Carlos")
+        plantas = {"{"}"Orquidea": {"{"}"Luz solar": True, "precio": 123.45{"}"}
+        , <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"Girasol":{" "}
+        {"{"}"Luz solar": True, "precio": 67.89{"}"}, <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"Lirio":{" "}
+        {"{"}"Luz solar": False, "precio": 45.67{"}"}, <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;"Cactus":{" "}
+        {"{"}"Luz solar": True, "precio": 89.99{"}"}
+        {"}"} <br /> <br />
+        <span className="keyword">def</span> agregar_planta(plantas, especie,
+        luz_solar, precio):
         <br />
-        invitados_2 = ("Lucía", "Pedro", "Sofía", "Carlos")
-        <br />
-        lista_completa = []
-        <br />
-        <br />
-        <span className="keyword">def</span> combinar_tuplas(tupla1, tupla2):
-        <br />
-        &nbsp;&nbsp;invitados_totales = tupla1 + tupla2
-        <br />
-        &nbsp;&nbsp;<span className="keyword">for</span> i{" "}
-        <span className="keyword">in</span> invitados_totales:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">if</span> i{" "}
-        <span className="keyword">not in</span> lista_completa:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lista_completa.append(i)
-        <br />
-        &nbsp;&nbsp;<span className="keyword">return</span>{" "}
-        tuple(lista_completa)
+        &nbsp;&nbsp;plantas[especie] = {"{"}"Luz solar": luz_solar, "precio":
+        precio{"}"}
         <br />
         <br />
-        invitados_totales = combinar_tuplas(invitados_1, invitados_2)
-        <br />
-        <span className="function">print</span>(invitados_totales)
+        agregar_planta(plantas, "Margarita", False, 34.56)
       </CodeBox>
     </ExerciseLayout>
   );

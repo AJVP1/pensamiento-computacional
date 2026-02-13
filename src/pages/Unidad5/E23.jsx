@@ -46,10 +46,12 @@ function Ejercicio23() {
         {"}"}
         {"}"} <br />
         <br />
-        estudiante_mayor = max(estudiantes, key=lambda x:
-        estudiantes[x]["edad"])
+        estudiante_mayor = <span className="function">
+          max
+        </span>(estudiantes, <span className="keyword">key </span>=
+        <span className="keyword"> lambda</span> x: estudiantes[x]["edad"])
         <br />
-        print(estudiante_mayor)
+        <span className="function">print</span>(estudiante_mayor)
       </CodeBox>
     </ExerciseLayout>
   );

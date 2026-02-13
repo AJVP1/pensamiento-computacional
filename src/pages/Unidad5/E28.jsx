@@ -35,32 +35,47 @@ function Ejercicio28() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        invitados_1 = ("Ana", "Juan", "Sofía", "Carlos")
+        productos = [ <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"{"}"nombre": "Producto
+        A", "fecha_vencimiento": "2024-12-31", "calidad": True{"}"},
         <br />
-        invitados_2 = ("Lucía", "Pedro", "Sofía", "Carlos")
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"{"}"nombre": "Producto
+        B", "fecha_vencimiento": "2023-06-30", "calidad": False{"}"},
         <br />
-        lista_completa = []
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"{"}"nombre": "Producto
+        C", "fecha_vencimiento": "2025-03-15", "calidad": True{"}"},
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"{"}"nombre": "Producto
+        D", "fecha_vencimiento": "2024-01-20", "calidad": False{"}"},
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"{"}"nombre": "Producto
+        E", "fecha_vencimiento": "2023-11-10", "calidad": True{"}"}
+        <br />
+        ] <br /> <br />
+        <span className="keyword">def</span>{" "}
+        eliminar_productos_defectuosos(productos):
+        <br />
+        &nbsp;&nbsp;defectuosos = []
+        <br />
+        &nbsp;&nbsp;<span className="keyword">for</span> producto{" "}
+        <span className="keyword">in</span> productos:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">if </span>
+        not producto["calidad"]:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;defectuosos.append(producto)
+        <br />
+        &nbsp;&nbsp;productos[:] = [producto{" "}
+        <span className="keyword">for</span> producto{" "}
+        <span className="keyword">in</span> productos{" "}
+        <span className="keyword">if </span>producto["calidad"]]
+        <br />
+        &nbsp;&nbsp;return (defectuosos, len(productos))
         <br />
         <br />
-        <span className="keyword">def</span> combinar_tuplas(tupla1, tupla2):
+        resultado = eliminar_productos_defectuosos(productos)
         <br />
-        &nbsp;&nbsp;invitados_totales = tupla1 + tupla2
-        <br />
-        &nbsp;&nbsp;<span className="keyword">for</span> i{" "}
-        <span className="keyword">in</span> invitados_totales:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">if</span> i{" "}
-        <span className="keyword">not in</span> lista_completa:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lista_completa.append(i)
-        <br />
-        &nbsp;&nbsp;<span className="keyword">return</span>{" "}
-        tuple(lista_completa)
-        <br />
-        <br />
-        invitados_totales = combinar_tuplas(invitados_1, invitados_2)
-        <br />
-        <span className="function">print</span>(invitados_totales)
+        <span className="function">print</span>(resultado)
       </CodeBox>
     </ExerciseLayout>
   );

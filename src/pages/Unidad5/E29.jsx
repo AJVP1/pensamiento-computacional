@@ -30,32 +30,42 @@ function Ejercicio29() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        invitados_1 = ("Ana", "Juan", "Sofía", "Carlos")
+        maratonistas = [{"{"}"nombre": "Juan", "DNI": 12345678, "maratones": [{" "}
         <br />
-        invitados_2 = ("Lucía", "Pedro", "Sofía", "Carlos")
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        {"{"}"nombre": "Maratón de Buenos Aires", "año": 2022, "puesto": 5,
+        "tiempo": 3.5{"}"}, <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        {"{"}"nombre": "Maratón de Nueva York", "año": 2021, "puesto": 10,
+        "tiempo": 3.8{"}"}, <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        {"{"}"nombre": "Maratón de Chicago", "año": 2023, "puesto": 3, "tiempo":
+        3.2{"}"}]{"}"}, <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"{"}"nombre": "Maria",
+        "DNI": 87654321, "maratones": [ <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        {"{"}"nombre": "Maratón de Buenos Aires", "año": 2022, "puesto": 15,
+        "tiempo": 4.0{"}"}, <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        {"{"}"nombre": "Maratón de Nueva York", "año": 2021, "puesto": 20,
+        "tiempo": 4.5{"}"}, <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        {"{"}"nombre": "Maratón de Chicago", "año": 2023, "puesto": 8, "tiempo":
+        3.9{"}"}]{"}"}
+        {"]"} <br />
         <br />
-        lista_completa = []
+        maratonistas_ordenados = sorted(maratonistas, key=lambda x: x["nombre"])
+        <br />
+        <span className="function">print</span>(maratonistas_ordenados)
         <br />
         <br />
-        <span className="keyword">def</span> combinar_tuplas(tupla1, tupla2):
+        <span className="keyword">for</span> maratonista{" "}
+        <span className="keyword">in</span> maratonistas:
         <br />
-        &nbsp;&nbsp;invitados_totales = tupla1 + tupla2
+        &nbsp;&nbsp;maratonista["maratones"] = sorted(maratonista["maratones"],
+        key=lambda x: x["tiempo"])
         <br />
-        &nbsp;&nbsp;<span className="keyword">for</span> i{" "}
-        <span className="keyword">in</span> invitados_totales:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">if</span> i{" "}
-        <span className="keyword">not in</span> lista_completa:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lista_completa.append(i)
-        <br />
-        &nbsp;&nbsp;<span className="keyword">return</span>{" "}
-        tuple(lista_completa)
-        <br />
-        <br />
-        invitados_totales = combinar_tuplas(invitados_1, invitados_2)
-        <br />
-        <span className="function">print</span>(invitados_totales)
+        &nbsp;&nbsp;<span className="function">print</span>(maratonista)
       </CodeBox>
     </ExerciseLayout>
   );

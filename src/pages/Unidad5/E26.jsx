@@ -18,32 +18,41 @@ function Ejercicio26() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        invitados_1 = ("Ana", "Juan", "Sofía", "Carlos")
+        peliculas = [ <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"{"}"nombre":
+        "Inception", "año": 2010, "puntuación": 9{"}"},
         <br />
-        invitados_2 = ("Lucía", "Pedro", "Sofía", "Carlos")
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"{"}"nombre": "The
+        Matrix", "año": 1999, "puntuación": 8.5{"}"},
         <br />
-        lista_completa = []
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"{"}"nombre": "The
+        Room", "año": 2003, "puntuación": 3.7{"}"},
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"{"}"nombre":
+        "Interstellar", "año": 2014, "puntuación": 8.6{"}"},
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"{"}"nombre": "Cats",
+        "año": 2019, "puntuación": 2.8{"}"}
+        <br />
+        ] <br /> <br />
+        <span className="keyword">def</span> peliculas_recomendadas(peliculas):
+        <br />
+        &nbsp;&nbsp;recomendadas = []
+        <br />
+        &nbsp;&nbsp;<span className="keyword">for</span> pelicula{" "}
+        <span className="keyword">in</span> peliculas:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">if </span>
+        pelicula["puntuación"] &gt; 7:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;recomendadas.append(pelicula)
+        <br />
+        &nbsp;&nbsp;<span className="keyword">return</span> recomendadas
         <br />
         <br />
-        <span className="keyword">def</span> combinar_tuplas(tupla1, tupla2):
+        peliculas_para_tomas = peliculas_recomendadas(peliculas)
         <br />
-        &nbsp;&nbsp;invitados_totales = tupla1 + tupla2
-        <br />
-        &nbsp;&nbsp;<span className="keyword">for</span> i{" "}
-        <span className="keyword">in</span> invitados_totales:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">if</span> i{" "}
-        <span className="keyword">not in</span> lista_completa:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lista_completa.append(i)
-        <br />
-        &nbsp;&nbsp;<span className="keyword">return</span>{" "}
-        tuple(lista_completa)
-        <br />
-        <br />
-        invitados_totales = combinar_tuplas(invitados_1, invitados_2)
-        <br />
-        <span className="function">print</span>(invitados_totales)
+        <span className="function">print</span>(peliculas_para_tomas)
       </CodeBox>
     </ExerciseLayout>
   );

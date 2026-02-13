@@ -36,32 +36,67 @@ function Ejercicio27() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        invitados_1 = ("Ana", "Juan", "Sofía", "Carlos")
+        notas = [ <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"{"}"nombre": "Ana",
+        "apellido": "García", "intento": 1, "nota": 8.5{"}"},
         <br />
-        invitados_2 = ("Lucía", "Pedro", "Sofía", "Carlos")
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"{"}"nombre": "Juan",
+        "apellido": "Pérez", "intento": 1, "nota": 7.0{"}"},
         <br />
-        lista_completa = []
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"{"}"nombre": "Sofía",
+        "apellido": "López", "intento": 2, "nota": 9.0{"}"},
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"{"}"nombre": "Carlos",
+        "apellido": "Gómez", "intento": 1, "nota": 6.5{"}"},
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{"{"}"nombre": "Lucía",
+        "apellido": "Martínez", "intento": 2, "nota": 8.0{"}"}
+        <br />
+        ] <br /> <br />
+        <span className="keyword">def</span> promedio_primer_intento(notas):
+        <br />
+        &nbsp;&nbsp;total = 0
+        <br />
+        &nbsp;&nbsp;contador = 0
+        <br />
+        &nbsp;&nbsp;<span className="keyword">for</span> nota{" "}
+        <span className="keyword">in</span> notas:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">if </span>
+        nota["intento"] == 1:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;total += nota["nota"]
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;contador += 1
+        <br />
+        &nbsp;&nbsp;<span className="keyword">return</span> total / contador
         <br />
         <br />
-        <span className="keyword">def</span> combinar_tuplas(tupla1, tupla2):
+        promedio = promedio_primer_intento(notas)
         <br />
-        &nbsp;&nbsp;invitados_totales = tupla1 + tupla2
+        <span className="function">print</span>(promedio) <br /> <br />
+        <span className="keyword">def</span> promedio_intento(notas, intento):
         <br />
-        &nbsp;&nbsp;<span className="keyword">for</span> i{" "}
-        <span className="keyword">in</span> invitados_totales:
+        &nbsp;&nbsp;total = 0
         <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">if</span> i{" "}
-        <span className="keyword">not in</span> lista_completa:
+        &nbsp;&nbsp;contador = 0
         <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;lista_completa.append(i)
+        &nbsp;&nbsp;<span className="keyword">for</span> nota{" "}
+        <span className="keyword">in</span> notas:
         <br />
-        &nbsp;&nbsp;<span className="keyword">return</span>{" "}
-        tuple(lista_completa)
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">if </span>
+        nota["intento"] == intento:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;total += nota["nota"]
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;contador += 1
+        <br />
+        &nbsp;&nbsp;<span className="keyword">return</span> total / contador
         <br />
         <br />
-        invitados_totales = combinar_tuplas(invitados_1, invitados_2)
+        promedio_intento_2 = promedio_intento(notas, 2)
         <br />
-        <span className="function">print</span>(invitados_totales)
+        <span className="function">print</span>(promedio_intento_2)
       </CodeBox>
     </ExerciseLayout>
   );
