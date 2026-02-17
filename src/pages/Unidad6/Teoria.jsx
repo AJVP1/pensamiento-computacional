@@ -538,7 +538,7 @@ export const Unidad6 = () => {
       <hr className="mt-6" />
       <h3 className="text-2xl font-semibold text-[#1d2554] mt-4">Contacto</h3>
       <p className="mt-2 mb-6">
-        Para alguna modificación o sugerencia, por favor mandar mail a
+        Para alguna modificación o sugerencia, por favor mandar mail a{" "}
         <a href="mailto:armando.charal1998@gmail.com">
           armando.charal1998@gmail.com
         </a>
