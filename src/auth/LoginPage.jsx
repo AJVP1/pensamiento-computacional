@@ -9,7 +9,7 @@ function LoginPage() {
 
   const login = (e) => {
     e.preventDefault();
-    if (username === "micro-2") {
+    if (username === "pc2026") {
       auth.login(username);
       setError("");
     } else {

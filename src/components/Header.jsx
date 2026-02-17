@@ -12,7 +12,7 @@ const Header = () => {
         <div>
           <p>Universidad de Buenos Aires</p>
           <p className="text-base text-white/85 font-medium">
-            Facultad de Ciencias Económicas
+            Facultad de Ciencias Exactas y Naturales
           </p>
         </div>
       </Link>
