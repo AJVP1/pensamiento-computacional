@@ -3,7 +3,7 @@ import { Link, Outlet } from "react-router-dom";
 import CodeBox from "../../components/CodeBox";
 
 export const Unidad6 = () => {
-  const ejercicios = Array.from({ length: 8 }, (_, i) => i + 1);
+  const ejercicios = Array.from({ length: 16 }, (_, i) => i + 1);
 
   return (
     <section className="bg-[#fafafa] max-w-270 mx-auto p-6">
@@ -519,6 +519,407 @@ export const Unidad6 = () => {
         <span className="function">registrar_evento</span>(
         <span className="string">"Archivo procesado correctamente"</span>)
       </CodeBox>
+
+      <h4 className="mt-6 text-sm md:text-base lg:text-lg">
+        <strong>2. Manejo de errores</strong>
+      </h4>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        En el trabajo con datos los errores son inevitables y su depuración
+        forma parte natural del desarrollo de software. En áreas como Analítica
+        de Datos, mejorar la calidad de la información —incluida la eliminación
+        de errores— puede consumir hasta un tercio del tiempo de un proyecto.
+        Además, cuanto más tarde se detecta un error, mayor es el costo de
+        corregirlo.
+      </p>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        En los sistemas, el ingreso de datos es uno de los puntos donde más
+        errores se producen, pero también el lugar más económico para
+        detectarlos y solucionarlos. Para disminuir la tasa de errores se puede
+        simplificar el formato de los datos, adaptarlos a sistemas de lectura
+        automática y validar los ingresos.
+      </p>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        La validación de ingreso es el proceso de verificar y eventualmente
+        rechazar datos para detectar posibles errores. Debe asumirse siempre que
+        el usuario puede equivocarse. No todos los errores pueden identificarse
+        ni siempre conviene validarlos; se recomienda validar cuando sea posible
+        y cuando la relación costo-beneficio lo justifique, especialmente en
+        datos que pertenecen a subconjuntos finitos y verificables, como edades,
+        fechas o ciertos valores numéricos. En cambio, no siempre es posible
+        comprobar la veracidad de datos como nombres o la exactitud real de una
+        edad dentro de un rango válido.
+      </p>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        Ante un ingreso erróneo pueden considerarse distintas acciones, pero la
+        práctica más adecuada es solicitar el reingreso del dato, siendo
+        tolerantes y ofreciendo nuevas oportunidades sin permitir que el
+        programa avance hasta recibir un valor válido.
+      </p>
+
+      <h5 className="mt-6 text-sm md:text-base lg:text-lg">
+        <em>2.1 Manejo de excepciones</em>
+      </h5>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        Una excepción es un evento que ocurre durante la ejecución de un
+        programa e interrumpe su flujo normal. Es un objeto de Python que
+        representa un error y contiene información sobre él.
+      </p>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        Cuando se produce una excepción, el mensaje indica la posición donde
+        ocurrió el error (por ejemplo, celda y línea), el tipo de error o nombre
+        de la excepción (como NameError) y una breve descripción del problema.
+        Un caso típico es definir una variable como “names” y luego llamarla
+        “name”, lo que genera un NameError porque ese identificador no está
+        definido.
+      </p>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        Python incluye múltiples excepciones predefinidas y también permite
+        crear excepciones personalizadas según las necesidades del programa.
+      </p>
+
+      <table className="w-9/10 mx-auto border-collapse border border-gray-300 mt-4 mb-6 rounded-2xl overflow-hidden shadow-md">
+        <thead>
+          <tr className="bg-gray-200">
+            <th className="border border-gray-300 px-4 py-2 text-left">
+              Excepción
+            </th>
+            <th className="border border-gray-300 px-4 py-2 text-left">
+              Causa del error
+            </th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">
+              <code>SyntaxError</code>
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              Error de sintaxis: el código no respeta las reglas del lenguaje.
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">
+              <code>NameError</code>
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              Se usa un nombre de variable o función que no está definido.
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">
+              <code>TypeError</code>
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              Operación o función aplicada a un tipo de dato incorrecto.
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">
+              <code>ValueError</code>
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              Valor inválido para el tipo de dato esperado.
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">
+              <code>IndexError</code>
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              Índice fuera de rango en listas o secuencias.
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">
+              <code>KeyError</code>
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              Clave inexistente al acceder a un diccionario.
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">
+              <code>AttributeError</code>
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              Se intenta acceder a un atributo o método que no existe.
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">
+              <code>ZeroDivisionError</code>
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              División por cero.
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">
+              <code>FileNotFoundError</code>
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              Archivo inexistente o ruta incorrecta al abrir un archivo.
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">
+              <code>ImportError</code>
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              Error al importar un módulo o un objeto de un módulo.
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">
+              <code>ModuleNotFoundError</code>
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              El módulo no está instalado o no se encuentra en el entorno.
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">
+              <code>AssertionError</code>
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              Falla una condición en una sentencia <code>assert</code>.
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">
+              <code>EOFError</code>
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              Se alcanza el fin de archivo o de entrada inesperadamente.
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">
+              <code>FloatingPointError</code>
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              Error en operaciones de coma flotante.
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">
+              <code>GeneratorExit</code>
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              Se solicita la finalización de un generador.
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">
+              <code>KeyboardInterrupt</code>
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              El usuario interrumpe la ejecución (por ejemplo, Ctrl+C).
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">
+              <code>MemoryError</code>
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              No hay memoria suficiente para completar la operación.
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">
+              <code>OSError</code>
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              Error relacionado con el sistema operativo (archivos, permisos,
+              E/S).
+            </td>
+          </tr>
+          <tr>
+            <td className="border border-gray-300 px-4 py-2">
+              <code>ReferenceError</code>
+            </td>
+            <td className="border border-gray-300 px-4 py-2">
+              Se usa una referencia débil a un objeto que ya fue recolectado.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h5 className="mt-6 text-sm md:text-base lg:text-lg">
+        <em>2.2 try/except</em>
+      </h5>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        Para capturar y manejar excepciones, disponemos de la sentencia
+        estructurada try/except. Python ejecuta el código e intenta realizar una
+        acción siguiendo la instrucción try y si tiene éxito, el programa
+        prosigue con normalidad. Sin embargo, si en el intento emerge un error,
+        la sentencia lo captura y lo trata de una manera conveniente en la
+        cláusula except. En otras palabras, el código que sigue a la instrucción
+        except es la respuesta del programa frente a cualquier excepción de la
+        cláusula try. Por ejempo:
+      </p>
+      <CodeBox title="Python">
+        <span className="keyword">try</span>:<br />
+        &nbsp;&nbsp;&nbsp;&nbsp;resultado = 10 / 0
+        <br />
+        <span className="keyword">except</span> ZeroDivisionError:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="function">print</span>(
+        <span className="string">"No se puede dividir por cero"</span>)
+      </CodeBox>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        En este ejemplo, el bloque try intenta realizar una división por cero,
+        lo que genera un ZeroDivisionError. La cláusula except captura esta
+        excepción específica y ejecuta el código para imprimir un mensaje de
+        error, evitando que el programa se detenga abruptamente.
+      </p>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        Los errores deben escribirse exactamente como los identifica Python. En
+        el ejemplo, el Código de error que pretendemos capturar es:
+        ZeroDivisionError. Debe anotarse tal cual.
+      </p>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        También podríamos querer “no hacer nada” frente a una excepción, pero
+        evitando que el programa se bloquee. Para ello, existe pass. Quizá pass
+        puede parecer poco útil en un primer momento, pero puede volverse tu
+        mejor amigo. Por ejemplo, mientras estás pensando la estructura del
+        código, y querés ir probando algunas líneas cuando aún no está
+        terminado, y evitar que el programa se interrumpa. Por ejemplo:
+      </p>
+      <CodeBox title="Python">
+        <span className="keyword">try</span>:<br />
+        &nbsp;&nbsp;&nbsp;&nbsp;resultado = 10 / 0
+        <br />
+        <span className="keyword">except</span>:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">pass</span>
+      </CodeBox>
+
+      <h5 className="mt-6 text-sm md:text-base lg:text-lg">
+        <em>2.3 try/except/else</em>
+      </h5>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        Además de las cláusulas try y except, también podemos usar una cláusula
+        else cuando deseamos ejecutar un bloque de código específico sólo si no
+        ocurre ninguna excepción en el bloque try.
+      </p>
+      <CodeBox title="Python">
+        <span className="keyword">try</span>:<br />
+        &nbsp;&nbsp;&nbsp;&nbsp;resultado = 10 / 0
+        <br />
+        <span className="keyword">except</span>:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="function">print</span>(
+        <span className="string">"Ocurrió una excepción"</span>)
+        <span className="keyword">else</span>:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="function">print</span>(
+        <span className="string">"No hubo excepciones"</span>)
+      </CodeBox>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        No es recomendable colocar demasiado código dentro del bloque try
+        porque:
+      </p>
+      <ul className="list-disc pl-5 mt-2 text-sm md:text-base lg:text-lg">
+        <li>Aumenta la probabilidad de capturar excepciones no previstas.</li>
+        <li>
+          Reduce la claridad del programa, ya que el try debe indicar qué parte
+          específica puede fallar y el except cómo se manejará ese error.
+        </li>
+      </ul>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        Por ello, el bloque try debe contener solo las líneas estrictamente
+        necesarias que puedan generar la excepción que se desea manejar.
+      </p>
+
+      <h5 className="mt-6 text-sm md:text-base lg:text-lg">
+        <em>2.4 try/except/else/finally</em>
+      </h5>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        Finalmente, también existe la cláusula finally, que se ejecuta siempre,
+        independientemente de si ocurrió una excepción o no. Es útil para
+        realizar tareas de limpieza o liberar recursos.
+      </p>
+      <CodeBox title="Python">
+        <span className="keyword">try</span>:<br />
+        &nbsp;&nbsp;&nbsp;&nbsp;resultado = 10 / 0
+        <br />
+        <span className="keyword">except</span>:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="function">print</span>(
+        <span className="string">"Ocurrió una excepción"</span>)
+        <span className="keyword">else</span>:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="function">print</span>(
+        <span className="string">"No hubo excepciones"</span>)
+        <span className="keyword">finally</span>:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="function">print</span>(
+        <span className="string">"Esto se ejecuta siempre"</span>)
+      </CodeBox>
+
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        En este ejemplo, el bloque finally se ejecutará tanto si ocurre una
+        excepción como si no, asegurando que el mensaje "Esto se ejecuta
+        siempre" se imprima en ambos casos.
+      </p>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        Esta propiedad es extremadamente útil para cualquier situación en la que
+        se requiera una limpieza vital después de una operación, como por
+        ejemplo, cuando se trabaja con archivos. Si encontramos algún problema
+        mientras procesamos los datos de un archivo y aún así queremos cerrarlo
+        al terminar, finally nos asegura que esto suceda. Si bien, finally es
+        muy utilizado en código más avanzado, sigue siendo una herramienta
+        importante que debemos conocer en esta etapa.
+      </p>
+
+      <h5 className="mt-6 text-sm md:text-base lg:text-lg">
+        <em>2.5 Raise</em>
+      </h5>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        En Python, raise nos permite lanzar una excepción si se produce una
+        cierta condición. La declaración raise es útil en situaciones en las que
+        necesitamos generar una excepción personalizada como al recibir datos
+        incorrectos o cualquier error de validación.
+      </p>
+      <CodeBox title="Python">
+        <span className="keyword">def</span>{" "}
+        <span className="function">validar_edad</span>(edad):
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">if</span> edad &lt;{" "}
+        <span className="number">0</span>:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;raise ValueError(
+        <span className="string">"La edad no puede ser negativa"</span>)
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">elif</span> edad &gt;{" "}
+        <span className="number">120</span>:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;raise ValueError(
+        <span className="string">"La edad no puede ser mayor a 120"</span>)
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">else</span>:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <span className="function">print</span>(
+        <span className="string">f"Edad válida: &#123;edad&#125;"</span>)
+        <br />
+        <br />
+        <span className="comment"># Uso: validar edades de ejemplo</span>
+        <br />
+        <span className="function">validar_edad</span>(
+        <span className="number">25</span>)<br />
+        <span className="function">validar_edad</span>(
+        <span className="number">-5</span>)<br />
+        <span className="function">validar_edad</span>(
+        <span className="number">150</span>)
+      </CodeBox>
+      <p className="mt-2 text-sm md:text-base lg:text-lg">
+        No es correcto lanzar una excepción para atajarla inmediatamente con un
+        except. Lanzar una excepción se suele utilizar para “elevar” el error a
+        una función previa y manejar el error desde ahí. Hay que usar raise de
+        forma razonable.
+      </p>
 
       {/* Practica */}
       <h3 className="text-2xl font-semibold text-[#1d2554] mt-6">Práctica</h3>

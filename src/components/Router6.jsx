@@ -10,6 +10,14 @@ const ejerciciosMap = {
   "ejercicio-6": lazy(() => import("../pages/Unidad6/E6")),
   "ejercicio-7": lazy(() => import("../pages/Unidad6/E7")),
   "ejercicio-8": lazy(() => import("../pages/Unidad6/E8")),
+  "ejercicio-9": lazy(() => import("../pages/Unidad6/E9")),
+  "ejercicio-10": lazy(() => import("../pages/Unidad6/E10")),
+  "ejercicio-11": lazy(() => import("../pages/Unidad6/E11")),
+  "ejercicio-12": lazy(() => import("../pages/Unidad6/E12")),
+  "ejercicio-13": lazy(() => import("../pages/Unidad6/E13")),
+  "ejercicio-14": lazy(() => import("../pages/Unidad6/E14")),
+  "ejercicio-15": lazy(() => import("../pages/Unidad6/E15")),
+  "ejercicio-16": lazy(() => import("../pages/Unidad6/E16")),
 };
 
 function Router6() {
