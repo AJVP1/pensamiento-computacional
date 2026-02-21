@@ -13,19 +13,17 @@ function Ejercicio12() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        <span className="keyword">with</span>{" "}
-        <span className="function">open</span>("pregunta.txt", "r+"){" "}
-        <span className="keyword">as</span> archivo:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;pregunta = archivo.
+        <span className="keyword">try</span>: <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;archivo = <span className="function">open</span>
+        ( "file.txt", "r") <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;contenido = archivo.
         <span className="function">read</span>() <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;<span className="function">print</span>
-        (pregunta) <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;respuesta ={" "}
-        <span className="function">input</span>("Ingrese su respuesta: ")
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;archivo.<span className="function">write</span>
-        (respuesta)
+        &nbsp;&nbsp;&nbsp;&nbsp;print(contenido) <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;archivo.<span className="function">close</span>
+        () <br />
+        <span className="keyword">except</span> FileNotFoundError: <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;print("No se pudo encontrar el archivo
+        file.txt")
       </CodeBox>
     </ExerciseLayout>
   );

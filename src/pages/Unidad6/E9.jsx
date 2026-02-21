@@ -16,20 +16,35 @@ function Ejercicio9() {
       </ul>
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
+      <p className="mmt-2 text-sm md:text-base lg:text-lg">
+        Para la primera parte, utilizando isnumeric(), el programa podría ser el
+        siguiente:
+      </p>
       <CodeBox title="Python">
-        <span className="keyword">with</span>{" "}
-        <span className="function">open</span>("pregunta.txt", "r+"){" "}
-        <span className="keyword">as</span> archivo:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;pregunta = archivo.
-        <span className="function">read</span>() <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;<span className="function">print</span>
-        (pregunta) <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;respuesta ={" "}
-        <span className="function">input</span>("Ingrese su respuesta: ")
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;archivo.<span className="function">write</span>
-        (respuesta)
+        numero = input("Ingrese un número entero: ") <br />
+        <span className="keyword">if</span> numero.isnumeric(): <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;print("El número ingresado es:", numero) <br />
+        <span className="keyword">else</span>: <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;print("Error: El valor ingresado no es un número
+        entero.")
+      </CodeBox>
+      <p className="mmt-2 text-sm md:text-base lg:text-lg">
+        La limitación de este método es que no considera números negativos ni
+        decimales, ya que isnumeric() solo devuelve True para cadenas que
+        contienen dígitos numéricos positivos.
+      </p>
+      <p className="mmt-2 text-sm md:text-base lg:text-lg">
+        Para la segunda parte, utilizando try/ except, el programa podría ser el
+        siguiente:
+      </p>
+      <CodeBox title="Python">
+        <span className="keyword">try</span>: <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;numero = <span className="function">int</span>(
+        input("Ingrese un número entero: ") ) <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;print("El número ingresado es:", numero) <br />
+        <span className="keyword">except</span> ValueError: <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;print("Error: El valor ingresado no es un número
+        entero.")
       </CodeBox>
     </ExerciseLayout>
   );

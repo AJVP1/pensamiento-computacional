@@ -13,19 +13,25 @@ function Ejercicio10() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        <span className="keyword">with</span>{" "}
-        <span className="function">open</span>("pregunta.txt", "r+"){" "}
-        <span className="keyword">as</span> archivo:
+        <span className="keyword">def</span> pedir_entero(): <br />
+        &nbsp;&nbsp;&nbsp;&nbsp; <span className="keyword">while</span>{" "}
+        <span className="keyword">True</span>: <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;numero = input( "Ingrese
+        un número entero: ") <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+        <span className="keyword">try</span>: <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return
+        <span className="function">int</span>(numero) <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{" "}
+        <span className="keyword">except</span>
+        ValueError: <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print("Error: El valor
+        ingresado no es un número entero. Intente de nuevo.") <br />
         <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;pregunta = archivo.
-        <span className="function">read</span>() <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;<span className="function">print</span>
-        (pregunta) <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;respuesta ={" "}
-        <span className="function">input</span>("Ingrese su respuesta: ")
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;archivo.<span className="function">write</span>
-        (respuesta)
+        numero1 = pedir_entero() <br />
+        numero2 = pedir_entero() <br />
+        producto = numero1 * numero2 <br />
+        print("El producto de", numero1, "y", numero2, "es:", producto)
       </CodeBox>
     </ExerciseLayout>
   );

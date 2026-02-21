@@ -14,7 +14,7 @@ function Ejercicio14() {
       <ul className="list-disc list-inside mt-2 text-sm md:text-base lg:text-lg">
         <li>un valor no válido, por ejemplo, una palabra.</li>
         <li>
-          un valor menor a 2, en en cuyo caso, mostrar el mensaje "Debe haber al
+          un valor menor a 2, en cuyo caso, mostrar el mensaje "Debe haber al
           menos 2 jugadores."
         </li>
         <li>
@@ -26,19 +26,55 @@ function Ejercicio14() {
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        <span className="keyword">with</span>{" "}
-        <span className="function">open</span>("pregunta.txt", "r+"){" "}
-        <span className="keyword">as</span> archivo:
+        <span className="keyword">def</span> pedir_numero_jugadores(): <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">while</span>{" "}
+        <span className="keyword">True</span>: <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <span className="keyword">try</span>:<br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;numero
+        = <span className="function">int</span>(input("Ingrese el número de
+        jugadores (2-4): ").strip())
         <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;pregunta = archivo.
-        <span className="function">read</span>() <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;<span className="function">print</span>
-        (pregunta) <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;respuesta ={" "}
-        <span className="function">input</span>("Ingrese su respuesta: ")
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <span className="keyword">except</span>{" "}
+        <span className="keyword">ValueError</span>:<br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print("Error:
+        El valor ingresado no es un número entero. Intente de nuevo.")
         <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;archivo.<span className="function">write</span>
-        (respuesta)
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;continue
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <br />
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <span className="keyword">if</span> numero &lt; 2:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print("Debe
+        haber al menos 2 jugadores.")
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;continue
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <span className="keyword">elif</span> numero &gt; 4:
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print("Se
+        puede jugar con un máximo de 4 jugadores.")
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;continue
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <span className="keyword">else</span>:<br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <span className="function">print</span>("Número de jugadores:", numero)
+        <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;return
+        numero
+        <br />
+        <br />
+        # Uso:
+        <br />
+        n = pedir_numero_jugadores()
+        <br />
       </CodeBox>
     </ExerciseLayout>
   );

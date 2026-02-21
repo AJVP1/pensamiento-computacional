@@ -21,20 +21,36 @@ function Ejercicio13() {
       </ul>
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
+      <p className="mmt-2 text-sm md:text-base lg:text-lg">
+        Para la primera parte, si se ingresa un índice que se encuentra fuera
+        del rango, se generará un error de tipo IndexError, indicando que el
+        índice está fuera del rango de la lista.
+      </p>
+      <p className="mmt-2 text-sm md:text-base lg:text-lg">
+        Para la segunda parte, el programa podría ser el siguiente:
+      </p>
+      <p className="mmt-2 text-sm md:text-base lg:text-lg">
+        La función podría ser la siguiente:
+      </p>
       <CodeBox title="Python">
-        <span className="keyword">with</span>{" "}
-        <span className="function">open</span>("pregunta.txt", "r+"){" "}
-        <span className="keyword">as</span> archivo:
+        <span className="keyword">def</span> mostrar_valor_en_indice(lista,
+        indice): <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">try</span>: <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;valor = lista[indice]{" "}
         <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;pregunta = archivo.
-        <span className="function">read</span>() <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;<span className="function">print</span>
-        (pregunta) <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;respuesta ={" "}
-        <span className="function">input</span>("Ingrese su respuesta: ")
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;archivo.<span className="function">write</span>
-        (respuesta)
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+        <span className="function">print</span>("El valor del indice es:",
+        valor) <br />
+        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">except</span>{" "}
+        IndexError: <br />
+        &nbsp;&nbsp;&nbsp;&nbsp; <span className="function">print</span>("Error:
+        El índice está fuera del rango de la lista.")
+      </CodeBox>
+      <p className="mmt-2 text-sm md:text-base lg:text-lg">Ejemplo de uso:</p>
+      <CodeBox title="Python">
+        mi_lista = [10, 20, 30, 40, 50] <br />
+        mostrar_valor_en_indice(mi_lista, 2) <br />
+        mostrar_valor_en_indice(mi_lista, 5)
       </CodeBox>
     </ExerciseLayout>
   );
