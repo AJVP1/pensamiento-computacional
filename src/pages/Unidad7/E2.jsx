@@ -6,62 +6,33 @@ function Ejercicio2() {
     <ExerciseLayout number={2}>
       <h3 className="text-2xl font-semibold mt-4">Enunciado</h3>
       <p className="mt-2mt-2 text-sm md:text-base lg:text-lg">
+        Sea el siguiente dataframe
+      </p>
+      <CodeBox language="python">
+        {`
+data = {
+    'nombre': ['Titanic', 'Kil Bill', 'Matrix', 'El padrino', 'Avatar',
+                        'Casablanca', 'El exorcista',  'Soy leyenda',
+                        'El club de la pelea', 'Mujercitas'],
+    'director': ['James Cameron', 'Quentin Tarantino', 'Hermanas Wachowski',
+                        'Francis Ford Coppola', 'James Cameron', 'Michael Curtiz',
+                        'William Friedkin', 'Francis Lawrence','David Fincher',
+                        'Greta Gerwig'],
+    'año': [1997, 2004, 1999, 1972, 2009, 1942, 1973, 2007, 1999, 2019],
+    'género': ['romance', 'acción', 'ciencia ficción', 'drama', 'ciencia ficción', 'drama', 'terror',
+                        'ciencia ficción', 'drama', 'drama'],
+    'puntaje': [8.6, None, 6.9, 7.5, 9.1, 6.0, None, None, 9.4, 8.0]
+}
+
+# Convertir el diccionario en un DataFrame de Pandas
+df = pd.DataFrame(data)`}
+      </CodeBox>
+      <p className="mt-2mt-2 text-sm md:text-base lg:text-lg">
         Mostrar sólo los nombres de las primeras 3 películas del DataFrame.
       </p>
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
-      <p className="mt-2mt-2 text-sm md:text-base lg:text-lg">
-        Para el punto 1.
-      </p>
-      <CodeBox title="Python">
-        <span className="keyword">with</span> open("regalo.txt", "r"){" "}
-        <span className="keyword">as</span> archivo:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;participantes = archivo.
-        <span className="function">read</span>().
-        <span className="function">splitlines</span>() <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;<span className="function">print</span>
-        (participantes)
-      </CodeBox>
-
-      <p className="mt-2mt-2 text-sm md:text-base lg:text-lg">
-        Para el punto 2.
-      </p>
-      <CodeBox title="Python">
-        <span className="keyword">def</span> calcular_dinero(participantes):
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">return</span>{" "}
-        len(participantes) * 1000
-        <br />
-        <br />
-        dinero_total = calcular_dinero(participantes){" "}
-        <span className="comment"># 5000</span>
-      </CodeBox>
-
-      <p className="mt-2mt-2 text-sm md:text-base lg:text-lg">
-        Para el punto 3.
-      </p>
-      <CodeBox title="Python">
-        <span className="keyword">with</span> open("regalo.txt", "r"){" "}
-        <span className="keyword">as</span> archivo:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;participantes = archivo.
-        <span className="function">read</span>().
-        <span className="function">splitlines</span>() <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">if</span> "Santi" in
-        participantes:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;participantes.append("Tomi")
-        <br />
-        <br />
-        <span className="keyword">with</span> open("regalo.txt", "w"){" "}
-        <span className="keyword">as</span> archivo:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;archivo.
-        <span className="function">write</span>("\\n".join(participantes))
-        <br />
-        <br />
-      </CodeBox>
+      <CodeBox title="Python">df.head(3)['nombre']</CodeBox>
     </ExerciseLayout>
   );
 }

@@ -5,38 +5,35 @@ function Ejercicio11() {
   return (
     <ExerciseLayout number={11}>
       <h3 className="text-2xl font-semibold mt-4">Enunciado</h3>
+      <p className="mt-2mt-2 text-sm md:text-base lg:text-lg">
+        Sea el siguiente dataframe
+      </p>
+      <CodeBox language="python">
+        {`
+data = {
+    'nombre': ['Titanic', 'Kil Bill', 'Matrix', 'El padrino', 'Avatar',
+                        'Casablanca', 'El exorcista',  'Soy leyenda',
+                        'El club de la pelea', 'Mujercitas'],
+    'director': ['James Cameron', 'Quentin Tarantino', 'Hermanas Wachowski',
+                        'Francis Ford Coppola', 'James Cameron', 'Michael Curtiz',
+                        'William Friedkin', 'Francis Lawrence','David Fincher',
+                        'Greta Gerwig'],
+    'año': [1997, 2004, 1999, 1972, 2009, 1942, 1973, 2007, 1999, 2019],
+    'género': ['romance', 'acción', 'ciencia ficción', 'drama', 'ciencia ficción', 'drama', 'terror',
+                        'ciencia ficción', 'drama', 'drama'],
+    'puntaje': [8.6, None, 6.9, 7.5, 9.1, 6.0, None, None, 9.4, 8.0]
+}
+
+# Convertir el diccionario en un DataFrame de Pandas
+df = pd.DataFrame(data)`}
+      </CodeBox>
       <p className="mmt-2 text-sm md:text-base lg:text-lg">
         Mostrar sólo el nombre y el año de las 3 películas más nuevas.
       </p>
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
       <CodeBox title="Python">
-        <span className="keyword">while</span>{" "}
-        <span className="keyword">True</span>: <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;divisor = input("Ingrese el divisor: ") <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;dividendo = input("Ingrese el dividendo: "){" "}
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp; <span className="keyword">try</span>: <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;divisor ={" "}
-        <span className="function">float</span>(divisor) <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;dividendo ={" "}
-        <span className="function">float</span>(dividendo) <br />
-        &nbsp;&nbsp;&nbsp;&nbsp; <span className="keyword">except</span>{" "}
-        ValueError: <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print("Error: Ambos valores
-        deben ser numéricos. Intente de nuevo.") <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{" "}
-        <span className="keyword">continue</span> <br />
-        &nbsp;&nbsp;&nbsp;&nbsp; <span className="keyword">if</span> divisor ==
-        0: <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print("Error: El divisor
-        no puede ser cero. Intente de nuevo.") <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;{" "}
-        <span className="keyword">continue</span> <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;cociente = dividendo / divisor <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;print("El cociente de", dividendo, "entre",
-        divisor, "es:", cociente) <br />
-        &nbsp;&nbsp;&nbsp;&nbsp; <span className="keyword">break</span>
+        df.sort_values(by="año", ascending=False).head(3)[["nombre", "año"]]
       </CodeBox>
     </ExerciseLayout>
   );

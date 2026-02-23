@@ -5,48 +5,37 @@ function Ejercicio6() {
   return (
     <ExerciseLayout number={6}>
       <h3 className="text-2xl font-semibold mt-4">Enunciado</h3>
+      <p className="mt-2mt-2 text-sm md:text-base lg:text-lg">
+        Sea el siguiente dataframe
+      </p>
+      <CodeBox language="python">
+        {`
+data = {
+    'nombre': ['Titanic', 'Kil Bill', 'Matrix', 'El padrino', 'Avatar',
+                        'Casablanca', 'El exorcista',  'Soy leyenda',
+                        'El club de la pelea', 'Mujercitas'],
+    'director': ['James Cameron', 'Quentin Tarantino', 'Hermanas Wachowski',
+                        'Francis Ford Coppola', 'James Cameron', 'Michael Curtiz',
+                        'William Friedkin', 'Francis Lawrence','David Fincher',
+                        'Greta Gerwig'],
+    'año': [1997, 2004, 1999, 1972, 2009, 1942, 1973, 2007, 1999, 2019],
+    'género': ['romance', 'acción', 'ciencia ficción', 'drama', 'ciencia ficción', 'drama', 'terror',
+                        'ciencia ficción', 'drama', 'drama'],
+    'puntaje': [8.6, None, 6.9, 7.5, 9.1, 6.0, None, None, 9.4, 8.0]
+}
+
+# Convertir el diccionario en un DataFrame de Pandas
+df = pd.DataFrame(data)`}
+      </CodeBox>
       <p className="mt-2">
         Mostrar las películas que tengan puntaje entre 6 y 8 y cuyo año de
         estreno sea anterior a los 2000.
       </p>
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
-      <p className="mt-2">Para el punto 1.</p>
+
       <CodeBox title="Python">
-        <span className="keyword">def</span> guardar_notas(notas, archivo):
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">with</span>{" "}
-        open(archivo, "a") <span className="keyword">as</span> f:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-        <span className="keyword">for</span> nota in notas:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;linea
-        = nota["nombre"] + ";" + nota["apellido"] + ";" + str(nota["dni"]) + ";"
-        + str(nota["nota"])
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;f.write(linea
-        + "\\n")
-      </CodeBox>
-      <p className="mt-2">Para el punto 2.</p>
-      <CodeBox title="Python">
-        <span className="keyword">def</span> contar_aprobados(archivo):
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;aprobados = 0
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">with</span>{" "}
-        open(archivo, "r") <span className="keyword">as</span> f:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;for linea in f:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;nombre,
-        apellido, dni, nota = linea.strip().split(";")
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; if int(nota) &gt; 4:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;<span className="function">return</span>{" "}
-        aprobados += 1
-        <br />
+        df[(df["puntaje"].between(6, 8)) & (df["año"] &lt; 2000)]
       </CodeBox>
     </ExerciseLayout>
   );

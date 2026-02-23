@@ -3,7 +3,7 @@ import { Link, Outlet } from "react-router-dom";
 import CodeBox from "../../components/CodeBox";
 
 export const Unidad7 = () => {
-  const ejercicios = Array.from({ length: 1 }, (_, i) => i + 1);
+  const ejercicios = Array.from({ length: 12 }, (_, i) => i + 1);
 
   return (
     <section className="bg-[#fafafa] max-w-270 mx-auto p-6">

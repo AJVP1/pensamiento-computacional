@@ -5,47 +5,32 @@ function Ejercicio5() {
   return (
     <ExerciseLayout number={5}>
       <h3 className="text-2xl font-semibold mt-4">Enunciado</h3>
+      <p className="mt-2mt-2 text-sm md:text-base lg:text-lg">
+        Sea el siguiente dataframe
+      </p>
+      <CodeBox language="python">
+        {`
+data = {
+    'nombre': ['Titanic', 'Kil Bill', 'Matrix', 'El padrino', 'Avatar',
+                        'Casablanca', 'El exorcista',  'Soy leyenda',
+                        'El club de la pelea', 'Mujercitas'],
+    'director': ['James Cameron', 'Quentin Tarantino', 'Hermanas Wachowski',
+                        'Francis Ford Coppola', 'James Cameron', 'Michael Curtiz',
+                        'William Friedkin', 'Francis Lawrence','David Fincher',
+                        'Greta Gerwig'],
+    'año': [1997, 2004, 1999, 1972, 2009, 1942, 1973, 2007, 1999, 2019],
+    'género': ['romance', 'acción', 'ciencia ficción', 'drama', 'ciencia ficción', 'drama', 'terror',
+                        'ciencia ficción', 'drama', 'drama'],
+    'puntaje': [8.6, None, 6.9, 7.5, 9.1, 6.0, None, None, 9.4, 8.0]
+}
+
+# Convertir el diccionario en un DataFrame de Pandas
+df = pd.DataFrame(data)`}
+      </CodeBox>
       <p className="mt-2">¿Qué cantidad de películas hay de cada género?</p>
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
-      <p className="mt-2">Para el punto 1.</p>
-      <CodeBox title="Python">
-        <span className="keyword">with</span> open("texto.txt", "r"){" "}
-        <span className="keyword">as</span> archivo:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;texto = archivo.read()
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;lineas = texto.splitlines()
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;for linea in lineas:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;nombre, codigo, precio,
-        stock = linea.split(";")
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print("Nombre
-        producto:", nombre)
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print("Código
-        producto:", codigo)
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print("Precio por
-        unidad:", precio)
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;print("Stock:", stock)
-      </CodeBox>
-      <p className="mt-2">Para el punto 2.</p>
-      <CodeBox title="Python">
-        <span className="keyword">def</span> agregar_producto(producto,
-        archivo):
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;linea = producto["nombre"] + ";" +
-        producto["codigo"] + ";" + producto["precio"] + ";" + producto["stock"]
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">with</span>{" "}
-        open(archivo, "a") <span className="keyword">as</span> f:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;f.write(linea + "\\n")
-      </CodeBox>
+      <CodeBox title="Python">df["género"].value_counts()</CodeBox>
     </ExerciseLayout>
   );
 }

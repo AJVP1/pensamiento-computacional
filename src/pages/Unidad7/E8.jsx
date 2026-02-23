@@ -5,48 +5,34 @@ function Ejercicio8() {
   return (
     <ExerciseLayout number={8}>
       <h3 className="text-2xl font-semibold mt-4">Enunciado</h3>
+      <p className="mt-2mt-2 text-sm md:text-base lg:text-lg">
+        Sea el siguiente dataframe
+      </p>
+      <CodeBox language="python">
+        {`
+data = {
+    'nombre': ['Titanic', 'Kil Bill', 'Matrix', 'El padrino', 'Avatar',
+                        'Casablanca', 'El exorcista',  'Soy leyenda',
+                        'El club de la pelea', 'Mujercitas'],
+    'director': ['James Cameron', 'Quentin Tarantino', 'Hermanas Wachowski',
+                        'Francis Ford Coppola', 'James Cameron', 'Michael Curtiz',
+                        'William Friedkin', 'Francis Lawrence','David Fincher',
+                        'Greta Gerwig'],
+    'año': [1997, 2004, 1999, 1972, 2009, 1942, 1973, 2007, 1999, 2019],
+    'género': ['romance', 'acción', 'ciencia ficción', 'drama', 'ciencia ficción', 'drama', 'terror',
+                        'ciencia ficción', 'drama', 'drama'],
+    'puntaje': [8.6, None, 6.9, 7.5, 9.1, 6.0, None, None, 9.4, 8.0]
+}
+
+# Convertir el diccionario en un DataFrame de Pandas
+df = pd.DataFrame(data)`}
+      </CodeBox>
       <p className="mt-2">
         Calcular el promedio del puntaje de todas las películas.
       </p>
 
       <h3 className="text-2xl font-semibold mt-4">Solución</h3>
-      <CodeBox title="Python">
-        <span className="keyword">with</span>{" "}
-        <span className="function">open</span>("colores.csv", "r"){" "}
-        <span className="keyword">as</span> archivo_csv:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;lineas = archivo_csv.
-        <span className="function">read</span>().
-        <span className="function">splitlines</span>()
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;<span className="keyword">with</span>{" "}
-        <span className="function">open</span>("colores.txt", "w"){" "}
-        <span className="keyword">as</span> archivo_txt:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-        <span className="keyword">for</span> linea{" "}
-        <span className="keyword">in</span> lineas:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;nombre,
-        color, gusta = linea.<span className="function">split</span>(",")
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;gusta
-        = gusta.<span className="function">strip</span>() <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-        <span className="keyword">if</span>
-        gusta == "sí":
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;archivo_txt.
-        <span className="function">write</span>( "A " + nombre + " sí le gusta
-        el " + color + "\\n")
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-        <span className="keyword">else</span>:
-        <br />
-        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;archivo_txt.
-        <span className="function">write</span>( "A " + nombre + " no le gusta
-        el " + color + "\\n")
-      </CodeBox>
+      <CodeBox title="Python">df["puntaje"].mean()</CodeBox>
     </ExerciseLayout>
   );
 }
