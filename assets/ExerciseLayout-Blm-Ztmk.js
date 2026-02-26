@@ -1,0 +1,1 @@
+import{j as t}from"./index-D3URA217.js";function x({number:e,title:s,children:a}){return t.jsxs("section",{className:"bg-[#fafafa] mx-auto p-6",children:[t.jsx("h2",{className:"text-4xl text-center text-[#1d2554] mt-6",children:s||`Ejercicio ${e}`}),a]})}export{x as E};
